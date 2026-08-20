@@ -1,0 +1,188 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = "Smarty Dubs | Mobile VW Transporter Specialist",
+  description = "Scotland's dedicated Mobile VW Transporter (T5 - T6.1) specialist based in Larbert."
+} = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="en-GB" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  
+  <!-- Favicon & Social Share Meta -->
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:image" content="/og-image.jpg" />
+  <meta property="og:type" content="website" />
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-[#181412] text-slate-100 font-sans antialiased selection:bg-[#f36e21] selection:text-slate-950 flex flex-col min-h-screen">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-gradient-to-r from-orange-700 via-[#f36e21] to-orange-700 text-[#fdf6e2] px-4 py-2 text-xs md:text-sm font-semibold">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+      <div class="flex items-center gap-2 text-center sm:text-left">
+        <span class="bg-[#181412] text-[#fdf6e2] text-[10px] uppercase tracking-widest px-2.5 py-0.5 rounded font-bold border border-[#fdf6e2]/20 shrink-0">
+          <i class="fa-solid fa-house-chimney-user text-[#f36e21] mr-1"></i> Mobile Doorstep Service
+        </span>
+        <span class="truncate"><i class="fa-solid fa-truck-fast mr-1.5"></i> Based in Larbert • Serving Central Scotland</span>
+      </div>
+      <div class="flex items-center gap-4 text-xs font-bold shrink-0">
+        <a href="tel:01506840000" class="hover:underline flex items-center bg-[#181412]/30 px-2.5 py-1 rounded">
+          <i class="fa-solid fa-phone text-[#fdf6e2] mr-1.5"></i> 01506 840 000
+        </a>
+        <span class="hidden md:inline text-[#fdf6e2]/60">|</span>
+        <span class="hidden md:inline"><i class="fa-regular fa-clock mr-1"></i> Mon - Fri: 8:30am - 5:30pm</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="sticky top-0 z-50 bg-[#181412]/95 backdrop-blur-md border-b border-[#3a312c] shadow-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 md:h-24">
+        
+        <!-- Logo -->
+        <a href="/" class="flex items-center gap-3.5 group">
+          <img 
+            src="/logo.png" 
+            alt="Smarty Dubs Logo" 
+            class="h-16 w-auto sm:h-20 object-contain group-hover:scale-105 transition-transform shrink-0"
+            onerror="this.onerror=null; this.style.display='none'; document.getElementById('fallback-logo-icon').style.display='flex';"
+          />
+          <div id="fallback-logo-icon" class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-[#241e1b] hidden items-center justify-center text-[#f36e21] font-black text-2xl shrink-0">
+            <i class="fa-solid fa-van-shuttle"></i>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-heading font-black text-2xl md:text-3xl tracking-tight text-[#fdf6e2] group-hover:text-[#f36e21] transition-colors leading-none">
+              SMARTY<span class="text-[#f36e21]">DUBS</span>
+            </span>
+            <span class="text-[10px] sm:text-[11px] text-slate-400 tracking-widest uppercase font-bold mt-1">
+              Mobile VW Transporter Specialist • Larbert
+            </span>
+          </div>
+        </a>
+
+        <!-- Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-6 font-semibold text-xs md:text-sm uppercase tracking-wider text-slate-300">
+          <a href="/" class="py-2 hover:text-[#f36e21] transition-colors">Home</a>
+          <a href="/services" class="py-2 hover:text-[#f36e21] transition-colors">Services</a>
+          <a href="/habitation" class="py-2 hover:text-[#f36e21] transition-colors">Habitation Checks</a>
+          <a href="/casestudies" class="py-2 hover:text-[#f36e21] transition-colors">Case Studies</a>
+          <a href="/about" class="py-2 hover:text-[#f36e21] transition-colors">About & Coverage</a>
+        </nav>
+
+        <!-- Header CTA Button -->
+        <div class="hidden sm:flex items-center gap-3">
+          <a href="/contact" class="px-5 py-3 rounded-xl bg-[#f36e21] hover:bg-orange-600 text-[#181412] font-black text-xs uppercase tracking-wider shadow-lg transition-all flex items-center gap-1.5">
+            <i class="fa-solid fa-van-shuttle"></i> Book Visit
+          </a>
+        </div>
+
+        <!-- Mobile Hamburger Button -->
+        <button id="mobileMenuBtn" class="lg:hidden p-2.5 rounded-lg text-slate-300 hover:text-white hover:bg-[#241e1b] focus:outline-none" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars text-2xl"></i>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden lg:hidden border-b border-[#3a312c] bg-[#181412] px-4 pt-3 pb-6 space-y-3">
+      <a href="/" class="block w-full py-2.5 px-3 rounded-lg text-slate-200 font-bold hover:bg-[#241e1b] hover:text-[#f36e21]">Home</a>
+      <a href="/services" class="block w-full py-2.5 px-3 rounded-lg text-slate-200 font-bold hover:bg-[#241e1b] hover:text-[#f36e21]">Mobile Services</a>
+      <a href="/habitation" class="block w-full py-2.5 px-3 rounded-lg text-slate-200 font-bold hover:bg-[#241e1b] hover:text-[#f36e21]">Habitation Checks</a>
+      <a href="/casestudies" class="block w-full py-2.5 px-3 rounded-lg text-slate-200 font-bold hover:bg-[#241e1b] hover:text-[#f36e21]">Case Studies</a>
+      <a href="/about" class="block w-full py-2.5 px-3 rounded-lg text-slate-200 font-bold hover:bg-[#241e1b] hover:text-[#f36e21]">About & Coverage</a>
+      <a href="/contact" class="block w-full text-center py-3 rounded-xl bg-[#f36e21] text-[#181412] font-black text-xs uppercase tracking-wider mt-2">
+        <i class="fa-solid fa-van-shuttle mr-2"></i> Book Visit
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Body Content Slot -->
+  <main class="flex-grow">
+    <slot />
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="bg-[#181412] border-t border-[#3a312c] text-slate-400 py-12 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+      <div class="grid md:grid-cols-4 gap-8">
+        
+        <div class="space-y-3 md:col-span-2">
+          <div class="flex items-center gap-3">
+            <img 
+              src="/logo.png" 
+              alt="Smarty Dubs Logo" 
+              class="h-10 w-auto object-contain"
+              onerror="this.onerror=null; this.style.display='none';"
+            />
+            <span class="font-heading font-black text-lg text-[#fdf6e2]">
+              SMARTY<span class="text-[#f36e21]">DUBS</span>
+            </span>
+          </div>
+          <p class="text-slate-400 text-xs leading-relaxed max-w-md">
+            Scotland's dedicated mobile VW Transporter (T5, T5.1, T6, T6.1) specialist based in Larbert. Bringing off-grid power, diesel night heaters, Fiamma awnings, and habitation checks right to your driveway across Central Scotland.
+          </p>
+        </div>
+
+        <div class="space-y-2">
+          <h4 class="font-heading font-bold text-[#fdf6e2] text-xs uppercase tracking-wider">Quick Links</h4>
+          <ul class="space-y-1.5 text-xs">
+            <li><a href="/" class="hover:text-[#f36e21] transition-colors">Home</a></li>
+            <li><a href="/services" class="hover:text-[#f36e21] transition-colors">Services</a></li>
+            <li><a href="/habitation" class="hover:text-[#f36e21] transition-colors">Habitation Checks</a></li>
+            <li><a href="/casestudies" class="hover:text-[#f36e21] transition-colors">Case Studies</a></li>
+            <li><a href="/about" class="hover:text-[#f36e21] transition-colors">About & Coverage</a></li>
+            <li><a href="/contact" class="hover:text-[#f36e21] transition-colors">Book Visit</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-2">
+          <h4 class="font-heading font-bold text-[#fdf6e2] text-xs uppercase tracking-wider">Mobile Service Area</h4>
+          <p class="text-slate-400 text-xs">
+            Based in Larbert. Servicing Stirling, Falkirk, Edinburgh, Glasgow, Fife, Clackmannanshire & Central Scotland.
+          </p>
+          <div class="pt-2 font-bold text-[#f36e21]">
+            <i class="fa-solid fa-phone mr-1"></i> 01506 840 000
+          </div>
+        </div>
+
+      </div>
+
+      <div class="border-t border-[#3a312c] pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-[11px] text-slate-500">
+        <span>© 2026 Smarty Dubs. All rights reserved. Volkswagen Transporter Specialist.</span>
+        <span>Larbert • Central Scotland • Driveway Doorstep Service</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Navigation Toggle Script -->
+  <script>
+    document.getElementById('mobileMenuBtn')?.addEventListener('click', () => {
+      document.getElementById('mobileMenu')?.classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>

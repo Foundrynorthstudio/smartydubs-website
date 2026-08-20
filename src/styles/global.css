@@ -1,0 +1,1 @@
+@import "tailwindcss";@layer base {:root {--color-brand-500: #f36e21;--color-brand-dark: #181412;--color-brand-card: #241e1b;--color-brand-border: #3a312c;--color-brand-cream: #fdf6e2;}body {background-color: #181412;color: #f1f5f9;font-family: 'Inter', sans-serif;}h1, h2, h3, h4, h5, h6 {font-family: 'Montserrat', sans-serif;}}

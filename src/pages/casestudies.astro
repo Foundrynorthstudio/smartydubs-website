@@ -1,222 +1,157 @@
-src/pages/casestudies.astro
-```astro
 ---
 import Layout from '../layouts/Layout.astro';
 ---
 
-<Layout
-  title="Case Studies & Driveway Upgrades | Smarty Dubs | VW Transporter Specialist"
-  description="Explore real VW Transporter (T5, T5.1, T6, T6.1) doorstep transformations across Stirling, Falkirk, Edinburgh, Glasgow & Fife. Off-grid solar, lithium batteries, Fiamma awnings, diesel heaters & mobile habitation checks."
+<Layout 
+  title="Driveway VW Upgrade Case Studies | Smarty Dubs" 
+  description="Real doorstep campervan projects across Stirling, Falkirk, Edinburgh, Glasgow & Fife. Lithium power, solar retrofits, Fiamma awnings, and habitation checks."
 >
-  <!-- Page Header Banner -->
-  <section class="py-16 bg-[#181412] border-b border-[#3a312c] relative overflow-hidden">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-      <div class="text-center max-w-3xl mx-auto space-y-4">
-        <span class="text-[#f36e21] font-bold text-xs uppercase tracking-widest bg-[#f36e21]/10 px-3.5 py-1.5 rounded-full border border-[#f36e21]/20 inline-block">
-          Real Doorstep Work Across Central Scotland
-        </span>
-        <h1 class="font-heading text-3xl sm:text-5xl font-black text-[#fdf6e2] leading-tight">
-          Case Studies & <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#f36e21] via-amber-400 to-orange-500">Driveway Upgrades</span>
-        </h1>
-        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-          See how Martin & Stevie transform VW Transporters directly on customer driveways. Zero hassle, zero garage drop-offs—just expert craftsmanship delivered to your home.
-        </p>
-      </div>
+  <!-- Page Header -->
+  <section class="py-16 border-b border-[#3a312c] bg-gradient-to-b from-[#181412] via-[#241e1b] to-[#181412]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
+      <span class="text-[#f36e21] font-bold text-xs uppercase tracking-widest bg-[#f36e21]/10 px-3.5 py-1.5 rounded-full border border-[#f36e21]/20">
+        Real Doorstep Work Across Central Scotland
+      </span>
+      <h1 class="font-heading text-4xl sm:text-5xl font-black text-[#fdf6e2]">Case Studies & Driveway Upgrades</h1>
+      <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto">
+        See how Martin & Stevie transform VW Transporters directly on customer driveways. Zero hassle, zero garage drop-offs—just expert craftsmanship delivered to your home.
+      </p>
     </div>
   </section>
 
   <!-- Case Studies Grid -->
-  <section class="py-16 bg-[#181412] border-b border-[#3a312c]">
+  <section class="py-16 border-b border-[#3a312c]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-      
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
         
-        <!-- Case Study 1 -->
-        <div class="bg-[#241e1b] border border-[#3a312c] rounded-2xl overflow-hidden group hover:border-[#f36e21]/50 transition-all flex flex-col justify-between">
-          <div>
-            <div class="h-52 relative overflow-hidden bg-slate-900">
-              <img 
-                src="/casestudy-stirling-t61.jpg" 
-                alt="VW T6.1 Stirling Off-Grid Lithium and Solar Upgrade" 
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=800&q=80';"
-              />
-              <div class="absolute top-3 left-3 bg-[#181412]/90 text-[#f36e21] text-[10px] font-bold px-2.5 py-1 rounded border border-[#3a312c]">
-                <i class="fa-solid fa-location-dot mr-1"></i> Stirling • Driveway
-              </div>
-            </div>
-            <div class="p-6 space-y-3">
-              <span class="text-slate-400 text-[11px] font-mono uppercase tracking-wider block">Vehicle: VW Transporter T6.1 Camper</span>
-              <h3 class="font-heading font-bold text-xl text-[#fdf6e2]">Off-Grid Solar & Diesel Heater Install</h3>
-              <p class="text-slate-400 text-xs leading-relaxed">
-                Prepared this T6.1 for a 2-week wild camping tour on the NC500. Fitted an ultra-slim 200W solar panel, 200Ah LiFePO4 lithium battery, Victron smart DC-DC charger, and underslung diesel night heater—all completed on the customer's driveway while they worked from home.
-              </p>
-              <div class="flex flex-wrap gap-1.5 pt-2 text-[10px]">
-                <span class="bg-[#181412] px-2.5 py-1 rounded border border-[#3a312c] text-slate-300">200Ah Lithium</span>
-                <span class="bg-[#181412] px-2.5 py-1 rounded border border-[#3a312c] text-slate-300">200W Solar Panel</span>
-                <span class="bg-[#181412] px-2.5 py-1 rounded border border-[#3a312c] text-slate-300">Diesel Heater</span>
-              </div>
+        <!-- Case Study 1: Stirling -->
+        <div class="bg-[#241e1b] border border-[#3a312c] rounded-2xl overflow-hidden flex flex-col justify-between">
+          <div class="relative h-48 bg-slate-900 overflow-hidden border-b border-[#3a312c]">
+            <img src="/casestudy-stirling.jpg" alt="VW T6.1 Off-Grid Solar & Diesel Heater Install Stirling" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=600&q=80';" />
+            <div class="absolute top-3 left-3 bg-[#181412]/90 border border-[#3a312c] text-[#fdf6e2] text-[10px] font-bold px-2.5 py-1 rounded">
+              <i class="fa-solid fa-location-dot text-[#f36e21] mr-1"></i> Stirling • Driveway
             </div>
           </div>
-          <div class="p-6 pt-0">
-            <a href="/contact" class="w-full py-3 rounded-xl bg-[#181412] hover:bg-slate-800 text-[#f36e21] border border-[#3a312c] font-bold text-xs uppercase tracking-wider transition-all text-center block">
-              Book Similar Upgrade <i class="fa-solid fa-arrow-right ml-1"></i>
-            </a>
+          <div class="p-6 space-y-3 flex-grow">
+            <span class="text-[11px] font-mono font-semibold text-[#f36e21]">VW Transporter T6.1 Camper</span>
+            <h3 class="font-heading font-bold text-lg text-[#fdf6e2]">Off-Grid Solar & Diesel Heater Install</h3>
+            <p class="text-slate-400 text-xs leading-relaxed">
+              Prepared this T6.1 for a 2-week wild camping tour on the NC500. Fitted an ultra-slim 200W solar panel, 200Ah LiFePO4 lithium battery, Victron smart DC-DC charger, and underslung diesel night heater—all completed on the customer's driveway while they worked from home.
+            </p>
+          </div>
+          <div class="px-6 pb-6 pt-2 border-t border-[#3a312c]/50 flex flex-wrap gap-1.5">
+            <span class="text-[10px] bg-[#181412] text-slate-300 px-2.5 py-1 rounded border border-[#3a312c]">200Ah Lithium</span>
+            <span class="text-[10px] bg-[#181412] text-slate-300 px-2.5 py-1 rounded border border-[#3a312c]">200W Solar Panel</span>
+            <span class="text-[10px] bg-[#181412] text-slate-300 px-2.5 py-1 rounded border border-[#3a312c]">Diesel Heater</span>
           </div>
         </div>
 
-        <!-- Case Study 2 -->
-        <div class="bg-[#241e1b] border border-[#3a312c] rounded-2xl overflow-hidden group hover:border-[#f36e21]/50 transition-all flex flex-col justify-between">
-          <div>
-            <div class="h-52 relative overflow-hidden bg-slate-900">
-              <img 
-                src="/casestudy-falkirk-t61.jpg" 
-                alt="VW T6.1 Fiamma Awning Fitting Falkirk" 
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1513311968627-2870ab60d78f?auto=format&fit=crop&w=800&q=80';"
-              />
-              <div class="absolute top-3 left-3 bg-[#181412]/90 text-[#f36e21] text-[10px] font-bold px-2.5 py-1 rounded border border-[#3a312c]">
-                <i class="fa-solid fa-location-dot mr-1"></i> Falkirk • Driveway
-              </div>
-            </div>
-            <div class="p-6 space-y-3">
-              <span class="text-slate-400 text-[11px] font-mono uppercase tracking-wider block">Vehicle: VW Transporter T6.1 Kombi</span>
-              <h3 class="font-heading font-bold text-xl text-[#fdf6e2]">Fiamma F45s Awning & Side Bars</h3>
-              <p class="text-slate-400 text-xs leading-relaxed">
-                Precision mounted a Deep Black Fiamma F45s cassette awning using dedicated VW roof rail brackets. Completed the exterior styling with matte black trapezoid side running bars and heavy-duty aluminium roof rails.
-              </p>
-              <div class="flex flex-wrap gap-1.5 pt-2 text-[10px]">
-                <span class="bg-[#181412] px-2.5 py-1 rounded border border-[#3a312c] text-slate-300">Fiamma F45s</span>
-                <span class="bg-[#181412] px-2.5 py-1 rounded border border-[#3a312c] text-slate-300">Matte Side Bars</span>
-                <span class="bg-[#181412] px-2.5 py-1 rounded border border-[#3a312c] text-slate-300">Roof Rails</span>
-              </div>
+        <!-- Case Study 2: Falkirk -->
+        <div class="bg-[#241e1b] border border-[#3a312c] rounded-2xl overflow-hidden flex flex-col justify-between">
+          <div class="relative h-48 bg-slate-900 overflow-hidden border-b border-[#3a312c]">
+            <img src="/casestudy-falkirk.jpg" alt="Fiamma F45s Awning Install Falkirk" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1513311968627-2870ab60d78f?auto=format&fit=crop&w=600&q=80';" />
+            <div class="absolute top-3 left-3 bg-[#181412]/90 border border-[#3a312c] text-[#fdf6e2] text-[10px] font-bold px-2.5 py-1 rounded">
+              <i class="fa-solid fa-location-dot text-[#f36e21] mr-1"></i> Falkirk • Driveway
             </div>
           </div>
-          <div class="p-6 pt-0">
-            <a href="/contact" class="w-full py-3 rounded-xl bg-[#181412] hover:bg-slate-800 text-[#f36e21] border border-[#3a312c] font-bold text-xs uppercase tracking-wider transition-all text-center block">
-              Book Awning Fitting <i class="fa-solid fa-arrow-right ml-1"></i>
-            </a>
+          <div class="p-6 space-y-3 flex-grow">
+            <span class="text-[11px] font-mono font-semibold text-[#f36e21]">VW Transporter T6.1 Kombi</span>
+            <h3 class="font-heading font-bold text-lg text-[#fdf6e2]">Fiamma F45s Awning & Side Bars</h3>
+            <p class="text-slate-400 text-xs leading-relaxed">
+              Precision mounted a Deep Black Fiamma F45s cassette awning using dedicated VW roof rail brackets. Completed the exterior styling with matte black trapezoid side running bars and heavy-duty aluminium roof rails.
+            </p>
+          </div>
+          <div class="px-6 pb-6 pt-2 border-t border-[#3a312c]/50 flex flex-wrap gap-1.5">
+            <span class="text-[10px] bg-[#181412] text-slate-300 px-2.5 py-1 rounded border border-[#3a312c]">Fiamma F45s</span>
+            <span class="text-[10px] bg-[#181412] text-slate-300 px-2.5 py-1 rounded border border-[#3a312c]">Matte Side Bars</span>
+            <span class="text-[10px] bg-[#181412] text-slate-300 px-2.5 py-1 rounded border border-[#3a312c]">Roof Rails</span>
           </div>
         </div>
 
-        <!-- Case Study 3 -->
-        <div class="bg-[#241e1b] border border-[#3a312c] rounded-2xl overflow-hidden group hover:border-[#f36e21]/50 transition-all flex flex-col justify-between">
-          <div>
-            <div class="h-52 relative overflow-hidden bg-slate-900">
-              <img 
-                src="/casestudy-edinburgh-t6.jpg" 
-                alt="VW T6 Audio Upgrade and Soundproofing Edinburgh" 
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=800&q=80';"
-              />
-              <div class="absolute top-3 left-3 bg-[#181412]/90 text-[#f36e21] text-[10px] font-bold px-2.5 py-1 rounded border border-[#3a312c]">
-                <i class="fa-solid fa-location-dot mr-1"></i> Edinburgh • Home
-              </div>
-            </div>
-            <div class="p-6 space-y-3">
-              <span class="text-slate-400 text-[11px] font-mono uppercase tracking-wider block">Vehicle: VW Transporter T6 California</span>
-              <h3 class="font-heading font-bold text-xl text-[#fdf6e2]">Cab Soundproofing & Audio Upgrade</h3>
-              <p class="text-slate-400 text-xs leading-relaxed">
-                Tackled road noise with full cab door soundproofing, custom door speaker adapters, active under-seat subwoofer, and an 9" Apple CarPlay touchscreen head unit with reversing camera integration.
-              </p>
-              <div class="flex flex-wrap gap-1.5 pt-2 text-[10px]">
-                <span class="bg-[#181412] px-2.5 py-1 rounded border border-[#3a312c] text-slate-300">Apple CarPlay</span>
-                <span class="bg-[#181412] px-2.5 py-1 rounded border border-[#3a312c] text-slate-300">Soundproofing</span>
-                <span class="bg-[#181412] px-2.5 py-1 rounded border border-[#3a312c] text-slate-300">Reversing Cam</span>
-              </div>
+        <!-- Case Study 3: Edinburgh -->
+        <div class="bg-[#241e1b] border border-[#3a312c] rounded-2xl overflow-hidden flex flex-col justify-between">
+          <div class="relative h-48 bg-slate-900 overflow-hidden border-b border-[#3a312c]">
+            <img src="/casestudy-edinburgh.jpg" alt="Cab Soundproofing and Audio Upgrade Edinburgh" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=600&q=80';" />
+            <div class="absolute top-3 left-3 bg-[#181412]/90 border border-[#3a312c] text-[#fdf6e2] text-[10px] font-bold px-2.5 py-1 rounded">
+              <i class="fa-solid fa-location-dot text-[#f36e21] mr-1"></i> Edinburgh • Home
             </div>
           </div>
-          <div class="p-6 pt-0">
-            <a href="/contact" class="w-full py-3 rounded-xl bg-[#181412] hover:bg-slate-800 text-[#f36e21] border border-[#3a312c] font-bold text-xs uppercase tracking-wider transition-all text-center block">
-              Book Cab Audio Upgrade <i class="fa-solid fa-arrow-right ml-1"></i>
-            </a>
+          <div class="p-6 space-y-3 flex-grow">
+            <span class="text-[11px] font-mono font-semibold text-[#f36e21]">VW Transporter T6 California</span>
+            <h3 class="font-heading font-bold text-lg text-[#fdf6e2]">Cab Soundproofing & Audio Upgrade</h3>
+            <p class="text-slate-400 text-xs leading-relaxed">
+              Tackled road noise with full cab door soundproofing, custom door speaker adapters, active under-seat subwoofer, and an 9" Apple CarPlay touchscreen head unit with reversing camera integration.
+            </p>
+          </div>
+          <div class="px-6 pb-6 pt-2 border-t border-[#3a312c]/50 flex flex-wrap gap-1.5">
+            <span class="text-[10px] bg-[#181412] text-slate-300 px-2.5 py-1 rounded border border-[#3a312c]">Apple CarPlay</span>
+            <span class="text-[10px] bg-[#181412] text-slate-300 px-2.5 py-1 rounded border border-[#3a312c]">Soundproofing</span>
+            <span class="text-[10px] bg-[#181412] text-slate-300 px-2.5 py-1 rounded border border-[#3a312c]">Reversing Cam</span>
           </div>
         </div>
 
-        <!-- Case Study 4 -->
-        <div class="bg-[#241e1b] border border-[#3a312c] rounded-2xl overflow-hidden group hover:border-[#f36e21]/50 transition-all flex flex-col justify-between">
-          <div>
-            <div class="h-52 relative overflow-hidden bg-slate-900">
-              <img 
-                src="/casestudy-glasgow-t51.jpg" 
-                alt="VW T5.1 Mobile Habitation Safety Check Glasgow" 
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80';"
-              />
-              <div class="absolute top-3 left-3 bg-[#181412]/90 text-[#f36e21] text-[10px] font-bold px-2.5 py-1 rounded border border-[#3a312c]">
-                <i class="fa-solid fa-location-dot mr-1"></i> Glasgow • Driveway
-              </div>
-            </div>
-            <div class="p-6 space-y-3">
-              <span class="text-slate-400 text-[11px] font-mono uppercase tracking-wider block">Vehicle: VW Transporter T5.1 Conversion</span>
-              <h3 class="font-heading font-bold text-xl text-[#fdf6e2]">Habitation Check & Gas Leak Repair</h3>
-              <p class="text-slate-400 text-xs leading-relaxed">
-                Conducted a full 2-hour doorstep habitation safety inspection. Identified a slight gas pressure drop during the manometer decay test, replaced aging gas hoses and regulator, and restored full gas safety compliance.
-              </p>
-              <div class="flex flex-wrap gap-1.5 pt-2 text-[10px]">
-                <span class="bg-[#181412] px-2.5 py-1 rounded border border-[#3a312c] text-slate-300">Gas Pressure Test</span>
-                <span class="bg-[#181412] px-2.5 py-1 rounded border border-[#3a312c] text-slate-300">230V Electrical Audit</span>
-                <span class="bg-[#181412] px-2.5 py-1 rounded border border-[#3a312c] text-slate-300">Safety Pass Certificate</span>
-              </div>
+        <!-- Case Study 4: Glasgow -->
+        <div class="bg-[#241e1b] border border-[#3a312c] rounded-2xl overflow-hidden flex flex-col justify-between">
+          <div class="relative h-48 bg-slate-900 overflow-hidden border-b border-[#3a312c]">
+            <img src="/casestudy-glasgow.jpg" alt="Habitation Check and Gas Leak Repair Glasgow" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=600&q=80';" />
+            <div class="absolute top-3 left-3 bg-[#181412]/90 border border-[#3a312c] text-[#fdf6e2] text-[10px] font-bold px-2.5 py-1 rounded">
+              <i class="fa-solid fa-location-dot text-[#f36e21] mr-1"></i> Glasgow • Driveway
             </div>
           </div>
-          <div class="p-6 pt-0">
-            <a href="/contact" class="w-full py-3 rounded-xl bg-[#181412] hover:bg-slate-800 text-[#f36e21] border border-[#3a312c] font-bold text-xs uppercase tracking-wider transition-all text-center block">
-              Book Habitation Check <i class="fa-solid fa-arrow-right ml-1"></i>
-            </a>
+          <div class="p-6 space-y-3 flex-grow">
+            <span class="text-[11px] font-mono font-semibold text-[#f36e21]">VW Transporter T5.1 Conversion</span>
+            <h3 class="font-heading font-bold text-lg text-[#fdf6e2]">Habitation Check & Gas Leak Repair</h3>
+            <p class="text-slate-400 text-xs leading-relaxed">
+              Conducted a full 2-hour doorstep habitation safety inspection. Identified a slight gas pressure drop during the manometer decay test, replaced aging gas hoses and regulator, and restored full gas safety compliance.
+            </p>
+          </div>
+          <div class="px-6 pb-6 pt-2 border-t border-[#3a312c]/50 flex flex-wrap gap-1.5">
+            <span class="text-[10px] bg-[#181412] text-slate-300 px-2.5 py-1 rounded border border-[#3a312c]">Gas Pressure Test</span>
+            <span class="text-[10px] bg-[#181412] text-slate-300 px-2.5 py-1 rounded border border-[#3a312c]">230V Electrical Audit</span>
+            <span class="text-[10px] bg-[#181412] text-slate-300 px-2.5 py-1 rounded border border-[#3a312c]">Safety Pass Certificate</span>
           </div>
         </div>
 
-        <!-- Case Study 5 -->
-        <div class="bg-[#241e1b] border border-[#3a312c] rounded-2xl overflow-hidden group hover:border-[#f36e21]/50 transition-all flex flex-col justify-between">
-          <div>
-            <div class="h-52 relative overflow-hidden bg-slate-900">
-              <img 
-                src="/casestudy-dunfermline-t6.jpg" 
-                alt="VW T6 Styling and Diagnostic Overhaul Dunfermline" 
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1486006920555-c77dce18193b?auto=format&fit=crop&w=800&q=80';"
-              />
-              <div class="absolute top-3 left-3 bg-[#181412]/90 text-[#f36e21] text-[10px] font-bold px-2.5 py-1 rounded border border-[#3a312c]">
-                <i class="fa-solid fa-location-dot mr-1"></i> Dunfermline, Fife • Workplace
-              </div>
-            </div>
-            <div class="p-6 space-y-3">
-              <span class="text-slate-400 text-[11px] font-mono uppercase tracking-wider block">Vehicle: VW Transporter T6 Startline</span>
-              <h3 class="font-heading font-bold text-xl text-[#fdf6e2]">Front Splitter & Computer Scan</h3>
-              <p class="text-slate-400 text-xs leading-relaxed">
-                Visited customer's office carpark in Fife. Completed a gloss black Sportline front splitter installation, rear tailgate spoiler fitment, and a full VW computer diagnostic fault scan ahead of their summer road trip.
-              </p>
-              <div class="flex flex-wrap gap-1.5 pt-2 text-[10px]">
-                <span class="bg-[#181412] px-2.5 py-1 rounded border border-[#3a312c] text-slate-300">Front Splitter</span>
-                <span class="bg-[#181412] px-2.5 py-1 rounded border border-[#3a312c] text-slate-300">Rear Spoiler</span>
-                <span class="bg-[#181412] px-2.5 py-1 rounded border border-[#3a312c] text-slate-300">VW Fault Scan</span>
-              </div>
+        <!-- Case Study 5: Dunfermline -->
+        <div class="bg-[#241e1b] border border-[#3a312c] rounded-2xl overflow-hidden flex flex-col justify-between">
+          <div class="relative h-48 bg-slate-900 overflow-hidden border-b border-[#3a312c]">
+            <img src="/casestudy-fife.jpg" alt="Front Splitter & Computer Scan Fife" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=80';" />
+            <div class="absolute top-3 left-3 bg-[#181412]/90 border border-[#3a312c] text-[#fdf6e2] text-[10px] font-bold px-2.5 py-1 rounded">
+              <i class="fa-solid fa-location-dot text-[#f36e21] mr-1"></i> Dunfermline, Fife • Workplace
             </div>
           </div>
-          <div class="p-6 pt-0">
-            <a href="/contact" class="w-full py-3 rounded-xl bg-[#181412] hover:bg-slate-800 text-[#f36e21] border border-[#3a312c] font-bold text-xs uppercase tracking-wider transition-all text-center block">
-              Book Exterior Styling <i class="fa-solid fa-arrow-right ml-1"></i>
-            </a>
+          <div class="p-6 space-y-3 flex-grow">
+            <span class="text-[11px] font-mono font-semibold text-[#f36e21]">VW Transporter T6 Startline</span>
+            <h3 class="font-heading font-bold text-lg text-[#fdf6e2]">Front Splitter & Computer Scan</h3>
+            <p class="text-slate-400 text-xs leading-relaxed">
+              Visited customer's office carpark in Fife. Completed a gloss black Sportline front splitter installation, rear tailgate spoiler fitment, and a full VW computer diagnostic fault scan ahead of their summer road trip.
+            </p>
+          </div>
+          <div class="px-6 pb-6 pt-2 border-t border-[#3a312c]/50 flex flex-wrap gap-1.5">
+            <span class="text-[10px] bg-[#181412] text-slate-300 px-2.5 py-1 rounded border border-[#3a312c]">Front Splitter</span>
+            <span class="text-[10px] bg-[#181412] text-slate-300 px-2.5 py-1 rounded border border-[#3a312c]">Rear Spoiler</span>
+            <span class="text-[10px] bg-[#181412] text-slate-300 px-2.5 py-1 rounded border border-[#3a312c]">VW Fault Scan</span>
           </div>
         </div>
 
       </div>
+    </div>
+  </section>
 
-      <!-- Call to Action Banner -->
-      <div class="bg-gradient-to-r from-[#241e1b] via-[#181412] to-[#241e1b] border border-[#f36e21]/30 p-8 sm:p-12 rounded-3xl text-center space-y-6 max-w-3xl mx-auto">
-        <div class="w-16 h-16 rounded-2xl bg-[#f36e21]/10 text-[#f36e21] border border-[#f36e21]/30 flex items-center justify-center text-3xl mx-auto">
-          <i class="fa-solid fa-van-shuttle"></i>
+  <!-- Bottom CTA Banner -->
+  <section class="py-12 bg-gradient-to-r from-[#241e1b] via-[#181412] to-[#241e1b] border-b border-[#3a312c]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 p-6 rounded-2xl bg-[#181412]/80 border border-[#f36e21]/30">
+        <div>
+          <h3 class="font-heading font-black text-xl text-[#fdf6e2]">Want Similar Upgrades on Your Driveway?</h3>
+          <p class="text-xs sm:text-sm text-slate-300 mt-1">
+            We service Stirling, Falkirk, Edinburgh, Glasgow, Fife, Clackmannanshire, and the Central Belt. Martin & Stevie bring all equipment directly to you.
+          </p>
         </div>
-        <h2 class="font-heading font-black text-2xl sm:text-3xl text-[#fdf6e2]">Want Similar Upgrades on Your Driveway?</h2>
-        <p class="text-slate-300 text-xs sm:text-sm leading-relaxed max-w-xl mx-auto">
-          We service Stirling, Falkirk, Edinburgh, Glasgow, Fife, Clackmannanshire, and the Central Belt. Martin & Stevie bring all equipment directly to you.
-        </p>
-        <a href="/contact" class="px-8 py-4 rounded-xl bg-[#f36e21] hover:bg-orange-600 text-[#181412] font-black text-xs uppercase tracking-wider transition-all inline-block shadow-xl">
+        <a href="/contact" class="px-6 py-3.5 rounded-xl bg-[#f36e21] hover:bg-orange-600 text-[#181412] font-extrabold text-xs uppercase tracking-wider shrink-0 w-full md:w-auto text-center">
           Book Your Mobile Doorstep Visit
         </a>
       </div>
-
     </div>
   </section>
 </Layout>

@@ -1,5 +1,3 @@
-src/pages/index.astro
-```astro
 ---
 import Layout from '../layouts/Layout.astro';
 ---
@@ -24,16 +22,19 @@ import Layout from '../layouts/Layout.astro';
           </h1>
 
           <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-            No hassle taking your campervan to a workshop. Based in Larbert, we bring our equipped mobile service vehicle directly to your driveway or workplace. Specialized upgrades, maintenance, off-grid electrics & solar, Fiamma awnings, diesel heaters, and habitation safety checks done at your door.
+            No hassle taking your campervan to a workshop. Based in Larbert, we bring our equipped mobile service vehicle directly to your driveway or workplace. Specialised upgrades, maintenance, off-grid electrics & solar, Fiamma awnings, diesel heaters, and habitation safety checks done at your door.
           </p>
 
           <!-- Specialized Vehicle Focus Bar -->
-          <div class="bg-[#241e1b]/90 border border-[#3a312c] p-3.5 rounded-2xl flex flex-wrap items-center justify-center lg:justify-start gap-3 text-xs font-bold text-slate-300">
-            <span class="text-[#f36e21] uppercase tracking-widest text-[11px]"><i class="fa-solid fa-circle-check mr-1"></i> Dedicated VW Transporter Models:</span>
-            <span class="bg-[#181412] px-3 py-1 rounded border border-[#3a312c] text-[#fdf6e2] font-mono">VW T6.1</span>
-            <span class="bg-[#181412] px-3 py-1 rounded border border-[#3a312c] text-[#fdf6e2] font-mono">VW T6</span>
-            <span class="bg-[#181412] px-3 py-1 rounded border border-[#3a312c] text-[#fdf6e2] font-mono">VW T5.1</span>
-            <span class="bg-[#181412] px-3 py-1 rounded border border-[#3a312c] text-[#fdf6e2] font-mono">VW T5</span>
+          <div class="bg-[#241e1b]/90 border border-[#3a312c] p-3.5 rounded-2xl flex flex-col gap-2">
+            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 text-xs font-bold text-slate-300">
+              <span class="text-[#f36e21] uppercase tracking-widest text-[11px]"><i class="fa-solid fa-circle-check mr-1"></i> Dedicated VW Transporter Models:</span>
+              <span class="bg-[#181412] px-3 py-1 rounded border border-[#3a312c] text-[#fdf6e2] font-mono">VW T6.1</span>
+              <span class="bg-[#181412] px-3 py-1 rounded border border-[#3a312c] text-[#fdf6e2] font-mono">VW T6</span>
+              <span class="bg-[#181412] px-3 py-1 rounded border border-[#3a312c] text-[#fdf6e2] font-mono">VW T5.1</span>
+              <span class="bg-[#181412] px-3 py-1 rounded border border-[#3a312c] text-[#fdf6e2] font-mono">VW T5</span>
+            </div>
+            <p class="text-xs text-slate-400 italic text-center lg:text-left">But we work on other camper models too!</p>
           </div>
 
           <!-- Mobile Service Coverage Callout -->
@@ -64,7 +65,7 @@ import Layout from '../layouts/Layout.astro';
                 <img src="/hero-transporter.jpg" 
                      alt="Mobile VW Transporter Upgrade Scotland" 
                      class="w-full h-full object-cover" 
-                     onerror="this.onerror=null; this.src='[https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=1000&q=80](https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=1000&q=80)';" />
+                     onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=1000&q=80';" />
                 <div class="absolute inset-0 bg-gradient-to-t from-[#181412]/90 via-transparent to-transparent"></div>
                 <div class="absolute bottom-3 left-3 right-3 flex justify-between items-end text-xs">
                   <span class="bg-[#f36e21] text-[#181412] font-black px-2.5 py-1 rounded uppercase tracking-widest text-[10px]">
@@ -109,9 +110,9 @@ import Layout from '../layouts/Layout.astro';
             <i class="fa-solid fa-circle-check"></i>
           </div>
           <div>
-            <h3 class="font-heading font-black text-xl text-[#fdf6e2]">100% Dedicated to Volkswagen Transporters (T6.1, T6, T5.1 & T5)</h3>
+            <h3 class="font-heading font-black text-xl text-[#fdf6e2]">Specialists on Volkswagen Transporters (T6.1, T6, T5.1 & T5)</h3>
             <p class="text-xs sm:text-sm text-slate-300 mt-1">
-              We don't work on Crafters, Caddys, or other van makes. By focusing strictly on Transporters from T5 up to the latest T6.1 models, our mobile service van carries specialized diagnostic software, exact-fit hardware, and bespoke components specifically for your van.
+              By focusing on Transporters from T5 up to T6.1 models, our mobile service van carries specialised diagnostic software, exact-fit hardware, and bespoke components specifically for your van. We do however work on other camper models, so please get in touch if your camper is not a VW.
             </p>
           </div>
         </div>
@@ -143,7 +144,7 @@ import Layout from '../layouts/Layout.astro';
           </div>
           <h3 class="font-heading font-bold text-xl text-[#fdf6e2]">Mobile Habitation Safety Checks</h3>
           <p class="text-slate-400 text-xs leading-relaxed">
-            LPG gas line pressure decay tests, 12V leisure and 230V mains electrical safety testing, water system function, and appliance operational audits carried out right outside your home.
+            Gas line pressure decay tests, 12V leisure and 230V mains electrical safety testing, water system function and cleaning, and appliance operational audits carried out right outside your home.
           </p>
         </div>
 
@@ -244,13 +245,13 @@ import Layout from '../layouts/Layout.astro';
               <img src="/home-casestudy-1.jpg" 
                    alt="Driveway Lithium Install VW T6.1" 
                    class="w-full h-full object-cover" 
-                   onerror="this.onerror=null; this.src='[https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=600&q=80](https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=600&q=80)';" />
+                   onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=600&q=80';" />
             </div>
             <div class="rounded-2xl overflow-hidden border border-[#3a312c] h-48 sm:h-56 bg-slate-900">
               <img src="/home-casestudy-2.jpg" 
                    alt="Driveway Awning Install VW Transporter T6.1" 
                    class="w-full h-full object-cover" 
-                   onerror="this.onerror=null; this.src='[https://images.unsplash.com/photo-1513311968627-2870ab60d78f?auto=format&fit=crop&w=600&q=80](https://images.unsplash.com/photo-1513311968627-2870ab60d78f?auto=format&fit=crop&w=600&q=80)';" />
+                   onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1513311968627-2870ab60d78f?auto=format&fit=crop&w=600&q=80';" />
             </div>
           </div>
         </div>
@@ -271,7 +272,7 @@ import Layout from '../layouts/Layout.astro';
         <div class="bg-[#241e1b] p-6 rounded-2xl border border-[#3a312c] space-y-4">
           <div class="text-[#f36e21] text-sm">★★★★★</div>
           <p class="text-slate-300 text-xs sm:text-sm italic leading-relaxed">
-            "Having Smarty Dubs come right to my house in Falkirk to perform the habitation safety check and gas pressure test on my T6.1 was brilliant. Saved me having to drive anywhere!"
+            "Having Smarty Dubs come right to my house in Falkirk to perform the habitation check and gas leak down test on my T6.1 was brilliant. Saved me having to drive anywhere!"
           </p>
           <div class="pt-2 border-t border-[#3a312c] flex items-center justify-between text-xs">
             <span class="font-bold text-[#fdf6e2]">Jane Dylan</span>
@@ -282,18 +283,18 @@ import Layout from '../layouts/Layout.astro';
         <div class="bg-[#241e1b] p-6 rounded-2xl border border-[#3a312c] space-y-4">
           <div class="text-[#f36e21] text-sm">★★★★★</div>
           <p class="text-slate-300 text-xs sm:text-sm italic leading-relaxed">
-            "The convenience of mobile fitting is unbeatable. Fitted a Fiamma F45s awning and DC-DC charger on my T6.1 while I worked from home in Stirling."
+            "The convenience of mobile fitting is unbeatable. Fitted a Fiamma F45s awning and DC-DC charger on my T5.1 while I worked from home in Stirling."
           </p>
           <div class="pt-2 border-t border-[#3a312c] flex items-center justify-between text-xs">
             <span class="font-bold text-[#fdf6e2]">Emily Johnson</span>
-            <span class="text-slate-500">VW T6.1 Kombi Owner (Stirling)</span>
+            <span class="text-slate-500">VW T5.1 Camper Owner (Stirling)</span>
           </div>
         </div>
 
         <div class="bg-[#241e1b] p-6 rounded-2xl border border-[#3a312c] space-y-4">
           <div class="text-[#f36e21] text-sm">★★★★★</div>
           <p class="text-slate-300 text-xs sm:text-sm italic leading-relaxed">
-            "Smarty Dubs sorted out my diesel heater on my driveway in Edinburgh before our NC500 trip. Knows VW Transporters inside out. Top class mobile service."
+            "Smarty Dubs sorted out my diesel heater on my driveway in Edinburgh before our Lake District trip. The guys clearly knew VW Transporters inside out. Top class mobile service."
           </p>
           <div class="pt-2 border-t border-[#3a312c] flex items-center justify-between text-xs">
             <span class="font-bold text-[#fdf6e2]">Robert Davidson</span>

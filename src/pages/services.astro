@@ -1,159 +1,133 @@
-src/pages/services.astro
-```astro
 ---
 import Layout from '../layouts/Layout.astro';
 ---
 
 <Layout 
-  title="Mobile Services & Upgrades | Smarty Dubs | VW Transporter Specialist"
-  description="Doorstep off-grid solar, lithium leisure batteries, Fiamma awnings, diesel heaters, cab audio soundproofing, styling & maintenance for VW Transporters in Central Scotland."
+  title="Mobile VW Transporter Upgrades & Services | Smarty Dubs" 
+  description="Driveway installation of off-grid lithium batteries, solar panels, Fiamma awnings, diesel night heaters, and styling across Central Scotland."
 >
   <!-- Page Header -->
-  <section class="py-16 bg-[#181412] border-b border-[#3a312c] relative overflow-hidden">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-      <div class="text-center max-w-3xl mx-auto space-y-4">
-        <span class="text-[#f36e21] font-bold text-xs uppercase tracking-widest bg-[#f36e21]/10 px-3.5 py-1.5 rounded-full border border-[#f36e21]/20 inline-block">
-          Delivered Directly To Your Door
-        </span>
-        <h1 class="font-heading text-3xl sm:text-5xl font-black text-[#fdf6e2] leading-tight">
-          Mobile VW Upgrades & <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#f36e21] via-amber-400 to-orange-500">Services</span>
-        </h1>
-        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-          We bring specialized tooling and technical expertise directly to your home or workplace across Stirling, Falkirk, Edinburgh, Glasgow & Fife.
-        </p>
-      </div>
+  <section class="py-16 border-b border-[#3a312c] bg-gradient-to-b from-[#181412] via-[#241e1b] to-[#181412]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
+      <span class="text-[#f36e21] font-bold text-xs uppercase tracking-widest bg-[#f36e21]/10 px-3.5 py-1.5 rounded-full border border-[#f36e21]/20">
+        Delivered Directly To Your Door
+      </span>
+      <h1 class="font-heading text-4xl sm:text-5xl font-black text-[#fdf6e2]">Mobile VW Upgrades & Services</h1>
+      <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto">
+        We bring specialised tooling and technical expertise directly to your home or workplace across Stirling, Falkirk, Edinburgh, Glasgow & Fife.
+      </p>
     </div>
   </section>
 
-  <!-- Detailed Service Deep Dives -->
-  <section class="py-16 bg-[#181412] border-b border-[#3a312c]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-      
-      <!-- Deep Dive 1: Off-Grid Solar & Electrics -->
-      <div class="bg-[#241e1b] border border-[#3a312c] rounded-3xl p-6 sm:p-10 grid lg:grid-cols-12 gap-8 items-center">
+  <!-- Services Detail List -->
+  <section class="py-16 border-b border-[#3a312c]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+
+      <!-- Service 1: Off-Grid Solar & Lithium Power -->
+      <div class="grid lg:grid-cols-12 gap-8 items-center bg-[#241e1b] border border-[#3a312c] p-6 sm:p-8 rounded-3xl">
         <div class="lg:col-span-7 space-y-4">
-          <div class="w-12 h-12 rounded-xl bg-[#f36e21]/10 border border-[#f36e21]/30 text-[#f36e21] flex items-center justify-center text-2xl">
-            <i class="fa-solid fa-solar-panel"></i>
+          <div class="inline-flex items-center gap-2 text-[#f36e21] font-bold text-xs uppercase tracking-wider">
+            <i class="fa-solid fa-solar-panel"></i> Electrical Retrofits
           </div>
-          <h2 class="font-heading font-black text-2xl sm:text-3xl text-[#fdf6e2]">1. Off-Grid Solar & Lithium Power</h2>
+          <h2 class="font-heading text-2xl sm:text-3xl font-black text-[#fdf6e2]">1. Off-Grid Solar & Lithium Power</h2>
           <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
-            Say goodbye to campsite hookup reliance. We supply and fit full off-grid power setups right outside your door. From smart Victron DC-DC chargers that protect VW smart alternators to lightweight LiFePO4 lithium batteries and roof solar panels, we build reliable power tailored to your journeys.
+            Say goodbye to campsite hookup reliance. We supply and fit full off-grid power setups right outside your door. From smart Victron DC-DC chargers that protect VW smart alternators to lightweight LiFePO4 lithium batteries and pop top solar panels, we build reliable power tailored for your on the road adventures.
           </p>
           <ul class="grid sm:grid-cols-2 gap-2 text-xs text-slate-300 pt-2 font-medium">
-            <li><i class="fa-solid fa-check text-[#f36e21] mr-2"></i> LiFePO4 Lithium Leisure Batteries</li>
-            <li><i class="fa-solid fa-check text-[#f36e21] mr-2"></i> Smart MPPT Solar Controllers</li>
-            <li><i class="fa-solid fa-check text-[#f36e21] mr-2"></i> Victron DC-DC Smart Chargers</li>
-            <li><i class="fa-solid fa-check text-[#f36e21] mr-2"></i> Pure Sine Wave Inverters</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#f36e21]"></i> LiFePO4 Lithium Leisure Batteries</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#f36e21]"></i> Smart MPPT Solar Controllers</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#f36e21]"></i> Victron DC-DC Smart Chargers</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#f36e21]"></i> Pure Sine Wave Inverters</li>
           </ul>
-          <div class="pt-2">
-            <a href="/contact" class="px-5 py-3 rounded-xl bg-[#f36e21] text-[#181412] font-black text-xs uppercase tracking-wider inline-block">
-              Inquire About Electrics Upgrade
+          <div class="pt-4">
+            <a href="/contact" class="px-6 py-3 rounded-xl bg-[#f36e21] hover:bg-orange-600 text-[#181412] font-black text-xs uppercase tracking-wider inline-flex items-center gap-2">
+              Inquire About Electrics Upgrade <i class="fa-solid fa-arrow-right"></i>
             </a>
           </div>
         </div>
-        <div class="lg:col-span-5">
-          <div class="rounded-2xl overflow-hidden border border-[#3a312c] h-64 shadow-xl bg-slate-900">
-            <img src="/service-solar-lithium.jpg" 
-                 alt="Mobile Solar & Electrical Upgrade VW Transporter" 
-                 class="w-full h-full object-cover"
-                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=800&q=80';" />
-          </div>
+        <div class="lg:col-span-5 h-64 rounded-2xl overflow-hidden border border-[#3a312c] bg-slate-900">
+          <img src="/service-solar.jpg" alt="VW Transporter Off-Grid Solar Installation" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=800&q=80';" />
         </div>
       </div>
 
-      <!-- Deep Dive 2: Awnings & Styling -->
-      <div class="bg-[#241e1b] border border-[#3a312c] rounded-3xl p-6 sm:p-10 grid lg:grid-cols-12 gap-8 items-center">
-        <div class="lg:col-span-5 order-2 lg:order-1">
-          <div class="rounded-2xl overflow-hidden border border-[#3a312c] h-64 shadow-xl bg-slate-900">
-            <img src="/service-awning-fitting.jpg" 
-                 alt="Fiamma Awning Mobile Fitting VW Transporter" 
-                 class="w-full h-full object-cover"
-                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1513311968627-2870ab60d78f?auto=format&fit=crop&w=800&q=80';" />
+      <!-- Service 2: Fiamma Awnings & Exterior Styling -->
+      <div class="grid lg:grid-cols-12 gap-8 items-center bg-[#241e1b] border border-[#3a312c] p-6 sm:p-8 rounded-3xl">
+        <div class="lg:col-span-7 space-y-4">
+          <div class="inline-flex items-center gap-2 text-[#f36e21] font-bold text-xs uppercase tracking-wider">
+            <i class="fa-solid fa-umbrella"></i> Exterior Upgrades
           </div>
-        </div>
-        <div class="lg:col-span-7 order-1 lg:order-2 space-y-4">
-          <div class="w-12 h-12 rounded-xl bg-[#f36e21]/10 border border-[#f36e21]/30 text-[#f36e21] flex items-center justify-center text-2xl">
-            <i class="fa-solid fa-umbrella"></i>
-          </div>
-          <h2 class="font-heading font-black text-2xl sm:text-3xl text-[#fdf6e2]">2. Fiamma Awnings & Exterior Styling</h2>
+          <h2 class="font-heading text-2xl sm:text-3xl font-black text-[#fdf6e2]">2. Fiamma Awnings & Exterior Styling</h2>
           <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
-            Double your outdoor living space in minutes. We mount Fiamma F45s cassette wind-out awnings directly on your driveway using dedicated VW T5/T6/T6.1 roof rail bracket kits for a clean factory finish. We also install side running bars, roof rails, and spoilers.
+            Double your outdoor living space in minutes. We mount Fiamma F45s cassette wind-out awnings directly on your driveway using dedicated VW T5/T6/T6.1 roof rail bracket kits for a clean factory finish. We also install side running bars, roof rails, spoilers, splitters, and roof rails fitted right on your driveway.
           </p>
           <ul class="grid sm:grid-cols-2 gap-2 text-xs text-slate-300 pt-2 font-medium">
-            <li><i class="fa-solid fa-check text-[#f36e21] mr-2"></i> Fiamma F45s Cassette Awnings</li>
-            <li><i class="fa-solid fa-check text-[#f36e21] mr-2"></i> VW Dedicated Roof Bracket Kits</li>
-            <li><i class="fa-solid fa-check text-[#f36e21] mr-2"></i> Matte Black & Stainless Side Running Bars</li>
-            <li><i class="fa-solid fa-check text-[#f36e21] mr-2"></i> Roof Rails & Sportline Spoilers</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#f36e21]"></i> Fiamma F45s Cassette Awnings</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#f36e21]"></i> VW Dedicated Roof Bracket Kits</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#f36e21]"></i> Matte Black & Stainless Side Running Bars</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#f36e21]"></i> Roof Rails & Spoilers</li>
           </ul>
-          <div class="pt-2">
-            <a href="/contact" class="px-5 py-3 rounded-xl bg-[#f36e21] text-[#181412] font-black text-xs uppercase tracking-wider inline-block">
-              Book Driveway Awning Fitting
+          <div class="pt-4">
+            <a href="/contact" class="px-6 py-3 rounded-xl bg-[#f36e21] hover:bg-orange-600 text-[#181412] font-black text-xs uppercase tracking-wider inline-flex items-center gap-2">
+              Book Driveway Awning Fitting <i class="fa-solid fa-arrow-right"></i>
             </a>
           </div>
         </div>
+        <div class="lg:col-span-5 h-64 rounded-2xl overflow-hidden border border-[#3a312c] bg-slate-900">
+          <img src="/service-awning.jpg" alt="Fiamma Awning Fitting VW Transporter" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1513311968627-2870ab60d78f?auto=format&fit=crop&w=800&q=80';" />
+        </div>
       </div>
 
-      <!-- Deep Dive 3: Diesel Night Heaters -->
-      <div class="bg-[#241e1b] border border-[#3a312c] rounded-3xl p-6 sm:p-10 grid lg:grid-cols-12 gap-8 items-center">
+      <!-- Service 3: Diesel Night Heaters -->
+      <div class="grid lg:grid-cols-12 gap-8 items-center bg-[#241e1b] border border-[#3a312c] p-6 sm:p-8 rounded-3xl">
         <div class="lg:col-span-7 space-y-4">
-          <div class="w-12 h-12 rounded-xl bg-[#f36e21]/10 border border-[#f36e21]/30 text-[#f36e21] flex items-center justify-center text-2xl">
-            <i class="fa-solid fa-fire-flame-curved"></i>
+          <div class="inline-flex items-center gap-2 text-[#f36e21] font-bold text-xs uppercase tracking-wider">
+            <i class="fa-solid fa-fire-flame-curved"></i> Heating Systems
           </div>
-          <h2 class="font-heading font-black text-2xl sm:text-3xl text-[#fdf6e2]">3. Diesel Night Heaters</h2>
+          <h2 class="font-heading text-2xl sm:text-3xl font-black text-[#fdf6e2]">3. Diesel Night Heaters</h2>
           <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
             Don't let cold Scottish weather end your camping season. We install and service high-efficiency diesel night heaters mounted under the seat base or underslung, tapped directly into your VW fuel tank with digital thermostat controls.
           </p>
           <ul class="grid sm:grid-cols-2 gap-2 text-xs text-slate-300 pt-2 font-medium">
-            <li><i class="fa-solid fa-check text-[#f36e21] mr-2"></i> Direct Fuel Tank Standpipe Pickup</li>
-            <li><i class="fa-solid fa-check text-[#f36e21] mr-2"></i> Digital Programmable Thermostats</li>
-            <li><i class="fa-solid fa-check text-[#f36e21] mr-2"></i> Underseat / Underslung Mounting</li>
-            <li><i class="fa-solid fa-check text-[#f36e21] mr-2"></i> On-Site Servicing & De-carbonizing</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#f36e21]"></i> Direct Fuel Tank Standpipe Pickup</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#f36e21]"></i> Digital Programmable Thermostats</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#f36e21]"></i> Underseat / Underslung Mounting</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#f36e21]"></i> On-Site Servicing & Installation</li>
           </ul>
-          <div class="pt-2">
-            <a href="/contact" class="px-5 py-3 rounded-xl bg-[#f36e21] text-[#181412] font-black text-xs uppercase tracking-wider inline-block">
-              Inquire About Diesel Heater
+          <div class="pt-4">
+            <a href="/contact" class="px-6 py-3 rounded-xl bg-[#f36e21] hover:bg-orange-600 text-[#181412] font-black text-xs uppercase tracking-wider inline-flex items-center gap-2">
+              Inquire About Diesel Heater <i class="fa-solid fa-arrow-right"></i>
             </a>
           </div>
         </div>
-        <div class="lg:col-span-5">
-          <div class="rounded-2xl overflow-hidden border border-[#3a312c] h-64 shadow-xl bg-slate-900">
-            <img src="/service-diesel-heater.jpg" 
-                 alt="Diesel Night Heater Installation VW Transporter" 
-                 class="w-full h-full object-cover"
-                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80';" />
-          </div>
+        <div class="lg:col-span-5 h-64 rounded-2xl overflow-hidden border border-[#3a312c] bg-slate-900">
+          <img src="/service-heater.jpg" alt="VW Transporter Diesel Heater Installation" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=800&q=80';" />
         </div>
       </div>
 
-      <!-- Deep Dive 4: Styling, Repairs & Maintenance -->
-      <div class="bg-[#241e1b] border border-[#3a312c] rounded-3xl p-6 sm:p-10 grid lg:grid-cols-12 gap-8 items-center">
-        <div class="lg:col-span-5 order-2 lg:order-1">
-          <div class="rounded-2xl overflow-hidden border border-[#3a312c] h-64 shadow-xl bg-slate-900">
-            <img src="/service-maintenance-styling.jpg" 
-                 alt="VW Transporter Styling & Maintenance Mobile Service" 
-                 class="w-full h-full object-cover"
-                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=800&q=80';" />
+      <!-- Service 4: Styling, Cabinetry Repairs & Upkeep -->
+      <div class="grid lg:grid-cols-12 gap-8 items-center bg-[#241e1b] border border-[#3a312c] p-6 sm:p-8 rounded-3xl">
+        <div class="lg:col-span-7 space-y-4">
+          <div class="inline-flex items-center gap-2 text-[#f36e21] font-bold text-xs uppercase tracking-wider">
+            <i class="fa-solid fa-wrench"></i> Cabinetry & Maintenance
           </div>
-        </div>
-        <div class="lg:col-span-7 order-1 lg:order-2 space-y-4">
-          <div class="w-12 h-12 rounded-xl bg-[#f36e21]/10 border border-[#f36e21]/30 text-[#f36e21] flex items-center justify-center text-2xl">
-            <i class="fa-solid fa-wrench"></i>
-          </div>
-          <h2 class="font-heading font-black text-2xl sm:text-3xl text-[#fdf6e2]">4. Styling, Cabinetry Repairs & Upkeep</h2>
+          <h2 class="font-heading text-2xl sm:text-3xl font-black text-[#fdf6e2]">4. Styling, Cabinetry Repairs & Upkeep</h2>
           <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
-            From Sportline front splitters and rear spoilers to fixing cabinetry hardware, rewires, tap replacements, and pre-trip diagnostic checks, Martin & Stevie provide complete doorstep care for your Transporter.
+            From front splitters and rear spoilers to fixing cabinetry hardware, rewires, tap replacements, and pre-trip diagnostic checks, Martin & Stevie provide complete doorstep care for your Transporter.
           </p>
           <ul class="grid sm:grid-cols-2 gap-2 text-xs text-slate-300 pt-2 font-medium">
-            <li><i class="fa-solid fa-check text-[#f36e21] mr-2"></i> Sportline Splitters & Rear Spoilers</li>
-            <li><i class="fa-solid fa-check text-[#f36e21] mr-2"></i> Furniture & Locker Hardware Repairs</li>
-            <li><i class="fa-solid fa-check text-[#f36e21] mr-2"></i> Complete Electrical Rewires</li>
-            <li><i class="fa-solid fa-check text-[#f36e21] mr-2"></i> Dedicated VW Diagnostic Computer Scans</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#f36e21]"></i> Splitters & Rear Spoilers</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#f36e21]"></i> Furniture & Locker Hardware Repairs</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#f36e21]"></i> Complete Electrical Rewires</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-[#f36e21]"></i> Dedicated VW Diagnostic Computer Scans</li>
           </ul>
-          <div class="pt-2">
-            <a href="/contact" class="px-5 py-3 rounded-xl bg-[#f36e21] text-[#181412] font-black text-xs uppercase tracking-wider inline-block">
-              Book Custom Doorstep Maintenance
+          <div class="pt-4">
+            <a href="/contact" class="px-6 py-3 rounded-xl bg-[#f36e21] hover:bg-orange-600 text-[#181412] font-black text-xs uppercase tracking-wider inline-flex items-center gap-2">
+              Book Custom Doorstep Maintenance <i class="fa-solid fa-arrow-right"></i>
             </a>
           </div>
+        </div>
+        <div class="lg:col-span-5 h-64 rounded-2xl overflow-hidden border border-[#3a312c] bg-slate-900">
+          <img src="/service-styling.jpg" alt="VW Transporter Styling and Repairs" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=800&q=80';" />
         </div>
       </div>
 

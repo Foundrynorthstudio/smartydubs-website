@@ -20,19 +20,15 @@ const {
   <title>{title}</title>
   <meta name="description" content={description} />
   
-  <!-- Favicon & Social Share Meta -->
   <link rel="icon" type="image/png" href="/favicon.png" />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   <meta property="og:image" content="/og-image.jpg" />
   <meta property="og:type" content="website" />
   
-  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
-  
-  <!-- Font Awesome 6 Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body class="bg-[#181412] text-slate-100 font-sans antialiased selection:bg-[#f36e21] selection:text-slate-950 flex flex-col min-h-screen">
@@ -47,8 +43,8 @@ const {
         <span class="truncate"><i class="fa-solid fa-truck-fast mr-1.5"></i> Based in Larbert • Serving Central Scotland</span>
       </div>
       <div class="flex items-center gap-4 text-xs font-bold shrink-0">
-        <a href="tel:01506840000" class="hover:underline flex items-center bg-[#181412]/30 px-2.5 py-1 rounded">
-          <i class="fa-solid fa-phone text-[#fdf6e2] mr-1.5"></i> 01506 840 000
+        <a href="tel:01324321024" class="hover:underline flex items-center bg-[#181412]/30 px-2.5 py-1 rounded">
+          <i class="fa-solid fa-phone text-[#fdf6e2] mr-1.5"></i> 01324 321024
         </a>
         <span class="hidden md:inline text-[#fdf6e2]/60">|</span>
         <span class="hidden md:inline"><i class="fa-regular fa-clock mr-1"></i> Mon - Fri: 8:30am - 5:30pm</span>
@@ -82,7 +78,7 @@ const {
           </div>
         </a>
 
-        <!-- Navigation Links (Home Removed) -->
+        <!-- Navigation Links (Home link removed) -->
         <nav class="hidden lg:flex items-center gap-6 font-semibold text-xs md:text-sm uppercase tracking-wider text-slate-300">
           <a href="/services" class="py-2 hover:text-[#f36e21] transition-colors">Services</a>
           <a href="/habitation" class="py-2 hover:text-[#f36e21] transition-colors">Habitation Checks</a>
@@ -107,7 +103,6 @@ const {
 
     <!-- Mobile Dropdown Menu -->
     <div id="mobileMenu" class="hidden lg:hidden border-b border-[#3a312c] bg-[#181412] px-4 pt-3 pb-6 space-y-3">
-      <a href="/" class="block w-full py-2.5 px-3 rounded-lg text-slate-200 font-bold hover:bg-[#241e1b] hover:text-[#f36e21]">Home</a>
       <a href="/services" class="block w-full py-2.5 px-3 rounded-lg text-slate-200 font-bold hover:bg-[#241e1b] hover:text-[#f36e21]">Mobile Services</a>
       <a href="/habitation" class="block w-full py-2.5 px-3 rounded-lg text-slate-200 font-bold hover:bg-[#241e1b] hover:text-[#f36e21]">Habitation Checks</a>
       <a href="/casestudies" class="block w-full py-2.5 px-3 rounded-lg text-slate-200 font-bold hover:bg-[#241e1b] hover:text-[#f36e21]">Case Studies</a>
@@ -141,14 +136,13 @@ const {
             </span>
           </div>
           <p class="text-slate-400 text-xs leading-relaxed max-w-md">
-            Scotland's dedicated mobile VW Transporter (T5, T5.1, T6, T6.1) specialist based in Larbert. Bringing off-grid power, diesel night heaters, Fiamma awnings, and habitation checks right to your driveway across Central Scotland.
+            Scotland's dedicated mobile VW Transporter (T5, T5.1, T6, T6.1) specialist based in Larbert. Bringing off-grid power, diesel night heaters, Fiamma awnings, upgrades and habitation checks right to your driveway across Central Scotland.
           </p>
         </div>
 
         <div class="space-y-2">
           <h4 class="font-heading font-bold text-[#fdf6e2] text-xs uppercase tracking-wider">Quick Links</h4>
           <ul class="space-y-1.5 text-xs">
-            <li><a href="/" class="hover:text-[#f36e21] transition-colors">Home</a></li>
             <li><a href="/services" class="hover:text-[#f36e21] transition-colors">Services</a></li>
             <li><a href="/habitation" class="hover:text-[#f36e21] transition-colors">Habitation Checks</a></li>
             <li><a href="/casestudies" class="hover:text-[#f36e21] transition-colors">Case Studies</a></li>
@@ -163,7 +157,7 @@ const {
             Based in Larbert. Servicing Stirling, Falkirk, Edinburgh, Glasgow, Fife, Clackmannanshire & Central Scotland.
           </p>
           <div class="pt-2 font-bold text-[#f36e21]">
-            <i class="fa-solid fa-phone mr-1"></i> 01506 840 000
+            <i class="fa-solid fa-phone mr-1"></i> 01324 321024
           </div>
         </div>
 
@@ -176,7 +170,6 @@ const {
     </div>
   </footer>
 
-  <!-- Mobile Navigation Toggle Script -->
   <script>
     document.getElementById('mobileMenuBtn')?.addEventListener('click', () => {
       document.getElementById('mobileMenu')?.classList.toggle('hidden');

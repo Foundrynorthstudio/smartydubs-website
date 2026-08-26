@@ -84,7 +84,7 @@ import Layout from '../layouts/Layout.astro';
               <p class="text-slate-400 text-xs mt-1">Fill out your details below and we will get back to you with available dates.</p>
             </div>
 
-            <form class="space-y-4 text-xs" name="doorstep-booking" action="/success" method="POST" netlify netlify-honeypot="bot-field">
+            <form id="booking-form" class="space-y-4 text-xs" name="doorstep-booking" method="POST" netlify netlify-honeypot="bot-field">
               <!-- Netlify Form Identity & Spam Protection -->
               <input type="hidden" name="form-name" value="doorstep-booking" />
               <p class="hidden">
@@ -142,7 +142,7 @@ import Layout from '../layouts/Layout.astro';
                 <textarea id="details" name="details" rows="4" placeholder="Tell us a bit about your van and what upgrades or maintenance you need done on your driveway..." class="w-full px-4 py-3 rounded-xl bg-[#181412] border border-[#3a312c] text-slate-100 focus:outline-none focus:border-[#f36e21]"></textarea>
               </div>
 
-              <button type="submit" class="w-full py-4 rounded-xl bg-[#f36e21] hover:bg-orange-600 text-[#181412] font-black text-xs uppercase tracking-wider shadow-lg transition-all flex items-center justify-center gap-2">
+              <button id="submit-btn" type="submit" class="w-full py-4 rounded-xl bg-[#f36e21] hover:bg-orange-600 text-[#181412] font-black text-xs uppercase tracking-wider shadow-lg transition-all flex items-center justify-center gap-2">
                 <i class="fa-solid fa-paper-plane"></i> Submit Doorstep Booking Request
               </button>
             </form>
@@ -152,4 +152,47 @@ import Layout from '../layouts/Layout.astro';
       </div>
     </div>
   </section>
+
+  <!-- Client-side script to handle Netlify submission via fetch -->
+  <script>
+    const form = document.getElementById('booking-form') as HTMLFormElement;
+    const submitBtn = document.getElementById('submit-btn') as HTMLButtonElement;
+    
+    if (form) {
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.innerText = 'Submitting...';
+        }
+        
+        const formData = new FormData(form);
+        
+        try {
+          const response = await fetch('/', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+            body: new URLSearchParams(formData as any).toString(),
+          });
+
+          if (response.ok) {
+            window.location.href = '/success';
+          } else {
+            alert('There was an issue submitting your form. Please call us directly at 01324 321024.');
+            if (submitBtn) {
+              submitBtn.disabled = false;
+              submitBtn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> Submit Doorstep Booking Request';
+            }
+          }
+        } catch (error) {
+          alert('Submission error. Please check your internet connection or call us directly.');
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> Submit Doorstep Booking Request';
+          }
+        }
+      });
+    }
+  </script>
 </Layout>

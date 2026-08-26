@@ -1,0 +1,43 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout 
+  title="Booking Enquiry Received | Smarty Dubs Mobile Specialist" 
+  description="Thank you for submitting your doorstep booking enquiry. Martin & Stevie will be in touch shortly."
+>
+  <section class="py-24 border-b border-[#3a312c] bg-gradient-to-b from-[#181412] via-[#241e1b] to-[#181412] min-h-[70vh] flex items-center">
+    <div class="max-w-3xl mx-auto px-4 text-center space-y-6">
+      
+      <div class="w-20 h-20 mx-auto rounded-3xl bg-[#f36e21]/10 border border-[#f36e21]/40 text-[#f36e21] flex items-center justify-center text-4xl shadow-xl">
+        <i class="fa-solid fa-circle-check"></i>
+      </div>
+
+      <span class="text-[#f36e21] font-bold text-xs uppercase tracking-widest bg-[#f36e21]/10 px-4 py-1.5 rounded-full border border-[#f36e21]/20 inline-block">
+        Enquiry Successfully Submitted
+      </span>
+
+      <h1 class="font-heading text-3xl sm:text-5xl font-black text-[#fdf6e2]">
+        Thanks! We've Got Your Request.
+      </h1>
+
+      <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl mx-auto">
+        Martin & Stevie have received your doorstep booking request. We'll review your campervan details and location, then call or message you back promptly to confirm availability.
+      </p>
+
+      <div class="p-6 bg-[#241e1b] border border-[#3a312c] rounded-2xl text-xs text-slate-300 space-y-2 max-w-md mx-auto text-left">
+        <strong class="text-[#fdf6e2] block text-sm font-bold border-b border-[#3a312c] pb-2">What Happens Next?</strong>
+        <p>1. We check our doorstep routing schedule for your postcode area.</p>
+        <p>2. We confirm exact parts compatibility for your van model.</p>
+        <p>3. We reach out via phone or email with date options.</p>
+      </div>
+
+      <div class="pt-4 flex justify-center gap-4">
+        <a href="/" class="px-8 py-4 rounded-xl bg-[#f36e21] hover:bg-orange-600 text-[#181412] font-black text-xs uppercase tracking-wider transition-all">
+          Return To Homepage
+        </a>
+      </div>
+
+    </div>
+  </section>
+</Layout>

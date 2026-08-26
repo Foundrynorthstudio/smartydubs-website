@@ -84,7 +84,7 @@ import Layout from '../layouts/Layout.astro';
               <p class="text-slate-400 text-xs mt-1">Fill out your details below and we will get back to you with available dates.</p>
             </div>
 
-            <form class="space-y-4 text-xs" name="doorstep-booking" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+            <form class="space-y-4 text-xs" name="doorstep-booking" action="/success" method="POST" data-netlify="true" netlify-honeypot="bot-field">
               <!-- Netlify Form Identity & Spam Protection -->
               <input type="hidden" name="form-name" value="doorstep-booking" />
               <p class="hidden">

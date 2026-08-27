@@ -28,9 +28,12 @@ import { caseStudies } from '../data/caseStudies';
           <a href={`/casestudies/${study.slug}`} class="group bg-[#241e1b] border border-[#3a312c] rounded-3xl overflow-hidden hover:border-[#f36e21]/50 transition-all flex flex-col justify-between">
             <div>
               <div class="aspect-video overflow-hidden relative">
-                <img src={study.image} alt={study.title} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                <img src={study.images[0]} alt={study.title} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
                 <span class="absolute top-3 left-3 bg-[#181412]/80 backdrop-blur-md text-[#f36e21] text-[10px] font-bold px-3 py-1 rounded-full border border-[#f36e21]/30">
                   <i class="fa-solid fa-location-dot mr-1"></i>{study.location}
+                </span>
+                <span class="absolute bottom-3 right-3 bg-[#181412]/80 backdrop-blur-md text-slate-300 text-[10px] font-bold px-2.5 py-1 rounded-full border border-[#3a312c]">
+                  <i class="fa-solid fa-images text-[#f36e21] mr-1"></i>{study.images.length} Photos
                 </span>
               </div>
               <div class="p-6 space-y-3">

@@ -34,9 +34,37 @@ const { study } = Astro.props;
         <h1 class="font-heading text-3xl sm:text-4xl font-black text-[#fdf6e2]">{study.title}</h1>
       </div>
 
-      <!-- Featured Image -->
-      <div class="rounded-3xl overflow-hidden border border-[#3a312c] aspect-video">
-        <img src={study.image} alt={study.title} class="w-full h-full object-cover" />
+      <!-- Interactive 3-Image Slider Component -->
+      <div class="relative rounded-3xl overflow-hidden border border-[#3a312c] aspect-video group bg-[#181412]">
+        
+        <!-- Images Wrapper -->
+        <div id="slider-track" class="w-full h-full flex transition-transform duration-500 ease-in-out">
+          {study.images.map((imgSrc, index) => (
+            <div class="w-full h-full shrink-0 relative">
+              <img src={imgSrc} alt={`${study.title} image ${index + 1}`} class="w-full h-full object-cover" />
+              <span class="absolute bottom-3 left-3 bg-[#181412]/80 backdrop-blur-md text-[#f36e21] text-[10px] font-bold px-3 py-1 rounded-full border border-[#f36e21]/30">
+                Image {index + 1} of {study.images.length}
+              </span>
+            </div>
+          ))}
+        </div>
+
+        <!-- Previous Button -->
+        <button id="prev-btn" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#181412]/80 border border-[#f36e21]/40 text-[#f36e21] flex items-center justify-center opacity-80 hover:opacity-100 hover:bg-[#f36e21] hover:text-[#181412] transition-all">
+          <i class="fa-solid fa-chevron-left text-sm"></i>
+        </button>
+
+        <!-- Next Button -->
+        <button id="next-btn" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#181412]/80 border border-[#f36e21]/40 text-[#f36e21] flex items-center justify-center opacity-80 hover:opacity-100 hover:bg-[#f36e21] hover:text-[#181412] transition-all">
+          <i class="fa-solid fa-chevron-right text-sm"></i>
+        </button>
+
+        <!-- Pagination Dots -->
+        <div class="absolute bottom-3 right-3 flex items-center gap-1.5 bg-[#181412]/80 backdrop-blur-md px-3 py-1.5 rounded-full border border-[#3a312c]">
+          {study.images.map((_, index) => (
+            <button data-index={index} class="dot w-2 h-2 rounded-full bg-slate-600 transition-all"></button>
+          ))}
+        </div>
       </div>
 
       <!-- Detail Content -->
@@ -92,4 +120,54 @@ const { study } = Astro.props;
 
     </div>
   </article>
+
+  <!-- Slider JavaScript Controller -->
+  <script>
+    const track = document.getElementById('slider-track') as HTMLElement;
+    const prevBtn = document.getElementById('prev-btn') as HTMLButtonElement;
+    const nextBtn = document.getElementById('next-btn') as HTMLButtonElement;
+    const dots = document.querySelectorAll('.dot');
+    
+    let currentIndex = 0;
+    const totalSlides = dots.length;
+
+    function updateSlider(index: number) {
+      if (!track) return;
+      currentIndex = index;
+      track.style.transform = `translateX(-${currentIndex * 100}%)`;
+      
+      dots.forEach((dot, i) => {
+        if (i === currentIndex) {
+          dot.classList.remove('bg-slate-600');
+          dot.classList.add('bg-[#f36e21]', 'w-4');
+        } else {
+          dot.classList.remove('bg-[#f36e21]', 'w-4');
+          dot.classList.add('bg-slate-600');
+        }
+      });
+    }
+
+    if (prevBtn && nextBtn) {
+      prevBtn.addEventListener('click', () => {
+        const newIndex = currentIndex === 0 ? totalSlides - 1 : currentIndex - 1;
+        updateSlider(newIndex);
+      });
+
+      nextBtn.addEventListener('click', () => {
+        const newIndex = currentIndex === totalSlides - 1 ? 0 : currentIndex + 1;
+        updateSlider(newIndex);
+      });
+
+      dots.forEach((dot) => {
+        dot.addEventListener('click', (e) => {
+          const target = e.target as HTMLElement;
+          const index = parseInt(target.getAttribute('data-index') || '0');
+          updateSlider(index);
+        });
+      });
+
+      // Initialise state
+      updateSlider(0);
+    }
+  </script>
 </Layout>

@@ -1,0 +1,95 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { caseStudies } from '../../data/caseStudies';
+
+export function getStaticPaths() {
+  return caseStudies.map((study) => ({
+    params: { slug: study.slug },
+    props: { study },
+  }));
+}
+
+const { study } = Astro.props;
+---
+
+<Layout 
+  title={`${study.title} | Smarty Dubs Case Study`}
+  description={study.summary}
+>
+  <article class="py-16 border-b border-[#3a312c]">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+      
+      <!-- Back Link -->
+      <a href="/casestudies" class="inline-flex items-center gap-2 text-[#f36e21] text-xs font-bold uppercase tracking-wider hover:underline">
+        <i class="fa-solid fa-arrow-left"></i> Back to Case Studies
+      </a>
+
+      <!-- Header & Badges -->
+      <div class="space-y-4">
+        <div class="flex flex-wrap gap-2 text-[11px] font-bold">
+          <span class="bg-[#f36e21]/10 text-[#f36e21] border border-[#f36e21]/20 px-3 py-1 rounded-full">{study.service}</span>
+          <span class="bg-[#241e1b] text-slate-300 border border-[#3a312c] px-3 py-1 rounded-full"><i class="fa-solid fa-location-dot text-[#f36e21] mr-1"></i>{study.location}</span>
+          <span class="bg-[#241e1b] text-slate-300 border border-[#3a312c] px-3 py-1 rounded-full">{study.vehicle}</span>
+        </div>
+        <h1 class="font-heading text-3xl sm:text-4xl font-black text-[#fdf6e2]">{study.title}</h1>
+      </div>
+
+      <!-- Featured Image -->
+      <div class="rounded-3xl overflow-hidden border border-[#3a312c] aspect-video">
+        <img src={study.image} alt={study.title} class="w-full h-full object-cover" />
+      </div>
+
+      <!-- Detail Content -->
+      <div class="space-y-6 text-slate-300 text-sm leading-relaxed bg-[#241e1b] border border-[#3a312c] p-6 sm:p-8 rounded-3xl">
+        <div class="space-y-2">
+          <h2 class="font-heading font-black text-xl text-[#fdf6e2]">Background & Requirements</h2>
+          <p>{study.challenge}</p>
+        </div>
+
+        <hr class="border-[#3a312c]" />
+
+        <div class="space-y-3">
+          <h2 class="font-heading font-black text-xl text-[#fdf6e2]">Work Carried Out</h2>
+          <ul class="space-y-2">
+            {study.results.map((item) => (
+              <li class="flex items-start gap-2 text-xs sm:text-sm text-slate-200">
+                <i class="fa-solid fa-circle-check text-[#f36e21] mt-1 shrink-0"></i>
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <hr class="border-[#3a312c]" />
+
+        <!-- Verified Review Quote -->
+        <div class="p-6 bg-[#181412] border border-[#f36e21]/30 rounded-2xl space-y-3">
+          <div class="flex items-center gap-1 text-[#f36e21] text-xs">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <span class="text-slate-400 ml-2 font-bold text-[11px]">Verified Customer Review</span>
+          </div>
+          <blockquote class="text-slate-200 italic text-xs sm:text-sm leading-relaxed">
+            "{study.solution}"
+          </blockquote>
+          <span class="block text-[#f36e21] font-bold text-xs">— {study.customer}</span>
+        </div>
+      </div>
+
+      <!-- Doorstep CTA Card -->
+      <div class="p-8 bg-gradient-to-r from-[#241e1b] to-[#181412] border border-[#f36e21]/30 rounded-3xl text-center space-y-4">
+        <h3 class="font-heading font-black text-2xl text-[#fdf6e2]">Need a Similar Upgrade on Your Driveway?</h3>
+        <p class="text-slate-300 text-xs sm:text-sm max-w-lg mx-auto">
+          Martin & Stevie bring fully equipped mobile service vans directly to your home or workplace across Central Scotland.
+        </p>
+        <a href="/contact" class="inline-block py-3.5 px-8 rounded-xl bg-[#f36e21] hover:bg-orange-600 text-[#181412] font-black text-xs uppercase tracking-wider shadow-lg transition-all">
+          Book Your Doorstep Visit
+        </a>
+      </div>
+
+    </div>
+  </article>
+</Layout>

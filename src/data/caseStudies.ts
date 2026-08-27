@@ -22,9 +22,9 @@ export interface CaseStudy {
       service: 'Full Conversion Package',
       summary: 'Complete living area transformation including a LiFePO4 off-grid lithium battery system, 230V mains hookup, ceiling insulation with flush LED lighting, side window with blackout curtains, and upgraded front & rear lights.',
       images: [
-        '/home-casestudy-1.jpg',
-        '/home-casestudy-2.jpg',
-        '/service-solar.jpg'
+        '/courtney-1.jpg',
+        '/courtney-2.jpg',
+        '/courtney-3.jpg'
       ],
       challenge: 'Courtney brought a blank canvas campervan to Smarty Dubs requiring a comprehensive package of essential living upgrades. The goal was to transform the van into a comfortable, fully powered touring vehicle ready for off-grid adventures and campsite stays across Scotland.',
       solution: 'Van handover complete from Smarty Dubs, based in Central Scotland. I just wanted to give a wee shout out to this company given how good the service and experience was. Lithium battery system fitted, electric hook up installed, sliding window fitted along with curtains, upgraded front and rear lights fitted, ceiling insulated and lighting fitted. All the work was finished to a high standard and was completed earlier than expected. The two men who run it have a wealth of knowledge and experience, both are VW campervan owners themselves. 10/10 service from the company. Excited for the next stage of my van build! Highly recommend Smarty Dubs. They are also mobile. Definitely worth a follow if you are considering getting work done!',
@@ -46,9 +46,9 @@ export interface CaseStudy {
       service: 'Custom Cabinetry & Joinery',
       summary: 'Modifying existing bed/seating frames for extra headroom while engineering a heavy-duty rear drawer and cooking shelf at the back doors for outdoor meal prep.',
       images: [
-        '/home-casestudy-2.jpg',
-        '/home-casestudy-1.jpg',
-        '/service-styling.jpg'
+        '/lisa-1.jpg',
+        '/lisa-2.jpg',
+        '/lisa-3.jpg'
       ],
       challenge: 'Lisa was experiencing restricted headroom inside her campervan due to an overly tall seating and bed frame setup. She also lacked a dedicated, functional cooking space and organized storage at the rear of the van.',
       solution: 'Martin at Smarty Dubs carried out a fantastic job on my camper van. He cut down my seating/bed frame furniture to give me some more head room and fitted a drawer to give me more storage and a cooking area shelf at the back doors. His craftsmanship and attention to detail are second to none. He had my van for around five hours and kindly pointed me towards local amenities and a nearby park where I could relax while I waited before collecting it. He’s friendly, professional, the work was very reasonably priced, and I’m absolutely delighted with the result. Highly recommended!',
@@ -68,9 +68,9 @@ export interface CaseStudy {
       service: 'Audio & Soundproofing',
       summary: 'Eliminating high-pitched cab squeaks, insulating doors with sound dampening matting, and upgrading door speakers for crisp road trip audio performance.',
       images: [
-        '/service-heater.jpg',
-        '/service-awning.jpg',
-        '/home-casestudy-1.jpg'
+        '/vicky-1.jpg',
+        '/vicky-2.jpg',
+        '/vicky-3.jpg'
       ],
       challenge: 'Vicky was frustrated by excessive road noise, high-pitched trim squeaks, and weak factory speaker audio during motorway driving. She needed an acoustic upgrade to make long trips quiet and enjoyable.',
       solution: 'Also, speakers are SO much better. The sound deadening has made a difference to cab noise too. No more high pitched squeaking either. Thanks for all you did today.',

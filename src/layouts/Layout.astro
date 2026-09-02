@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import CookieConsent from '../components/CookieConsent.astro';
 
 interface Props {
   title?: string;
@@ -148,6 +149,8 @@ const {
             <li><a href="/casestudies" class="hover:text-[#f36e21] transition-colors">Case Studies</a></li>
             <li><a href="/about" class="hover:text-[#f36e21] transition-colors">About & Coverage</a></li>
             <li><a href="/contact" class="hover:text-[#f36e21] transition-colors">Book Visit</a></li>
+            <li><a href="/privacy" class="hover:text-[#f36e21] transition-colors">Privacy &amp; Cookies</a></li>
+            <li><button type="button" data-cookie-settings class="hover:text-[#f36e21] transition-colors text-left">Cookie Settings</button></li>
           </ul>
         </div>
 
@@ -165,10 +168,18 @@ const {
 
       <div class="border-t border-[#3a312c] pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-[11px] text-slate-500">
         <span>© 2026 Smarty Dubs. All rights reserved. Volkswagen Transporter Specialist.</span>
-        <span>Larbert • Central Scotland • Driveway Doorstep Service</span>
+        <div class="flex flex-wrap items-center justify-center gap-x-3 gap-y-1">
+          <a href="/privacy" class="hover:text-[#f36e21] transition-colors">Privacy &amp; Cookies</a>
+          <span aria-hidden="true">•</span>
+          <button type="button" data-cookie-settings class="hover:text-[#f36e21] transition-colors">Cookie Settings</button>
+          <span aria-hidden="true">•</span>
+          <span>Larbert • Central Scotland • Driveway Doorstep Service</span>
+        </div>
       </div>
     </div>
   </footer>
+
+  <CookieConsent />
 
   <script>
     document.getElementById('mobileMenuBtn')?.addEventListener('click', () => {

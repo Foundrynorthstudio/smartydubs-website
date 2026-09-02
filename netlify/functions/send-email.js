@@ -11,8 +11,9 @@ export async function handler(event) {
     const data = JSON.parse(event.body);
 
     await resend.emails.send({
-      from: 'Smarty Dubs Web <onboarding@resend.dev>',
+      from: 'Smarty Dubs Web <notifications@smartydubs.co.uk>',
       to: 'martin@smartydubs.co.uk',
+      replyTo: data.email,
       subject: `New Doorstep Booking: ${data.name} (${data.location})`,
       html: `
         <h2>New Doorstep Booking Request</h2>

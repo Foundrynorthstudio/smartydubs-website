@@ -12,122 +12,106 @@ export function getStaticPaths() {
 const { study } = Astro.props;
 ---
 
-<Layout 
+<Layout
   title={`${study.title} | Smarty Dubs Case Study`}
   description={study.summary}
 >
-  <article class="py-16 border-b border-[#3a312c]">
+  <article class="py-14 md:py-20 border-b border-hairline">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-      
-      <!-- Back Link -->
-      <a href="/casestudies" class="inline-flex items-center gap-2 text-[#f36e21] text-xs font-bold uppercase tracking-wider hover:underline">
+      <a href="/casestudies" class="inline-flex items-center gap-2 text-signal font-mono text-xs font-bold uppercase tracking-wider hover:underline">
         <i class="fa-solid fa-arrow-left"></i> Back to Case Studies
       </a>
 
-      <!-- Header & Badges -->
       <div class="space-y-4">
-        <div class="flex flex-wrap gap-2 text-[11px] font-bold">
-          <span class="bg-[#f36e21]/10 text-[#f36e21] border border-[#f36e21]/20 px-3 py-1 rounded-full">{study.service}</span>
-          <span class="bg-[#241e1b] text-slate-300 border border-[#3a312c] px-3 py-1 rounded-full"><i class="fa-solid fa-location-dot text-[#f36e21] mr-1"></i>{study.location}</span>
-          <span class="bg-[#241e1b] text-slate-300 border border-[#3a312c] px-3 py-1 rounded-full">{study.vehicle}</span>
+        <div class="flex flex-wrap gap-2 font-mono text-[11px]">
+          <span class="bg-moss/40 text-chalk border border-moss px-3 py-1 rounded">{study.service}</span>
+          <span class="bg-charcoal text-muted border border-hairline px-3 py-1 rounded"><i class="fa-solid fa-location-dot text-signal mr-1"></i>{study.location}</span>
+          <span class="bg-charcoal text-muted border border-hairline px-3 py-1 rounded">{study.vehicle}</span>
         </div>
-        <h1 class="font-heading text-3xl sm:text-4xl font-black text-[#fdf6e2]">{study.title}</h1>
+        <h1 class="font-heading font-extrabold text-4xl sm:text-5xl uppercase text-chalk leading-none">{study.title}</h1>
       </div>
 
-      <!-- Interactive 3-Image Slider Component -->
-      <div class="relative rounded-3xl overflow-hidden border border-[#3a312c] aspect-video group bg-[#181412]">
-        
-        <!-- Images Wrapper -->
+      <!-- Interactive Image Slider -->
+      <div class="relative rounded-2xl overflow-hidden border border-hairline aspect-video bg-peat">
         <div id="slider-track" class="w-full h-full flex transition-transform duration-500 ease-in-out">
           {study.images.map((imgSrc, index) => (
             <div class="w-full h-full shrink-0 relative">
               <img src={imgSrc} alt={`${study.title} image ${index + 1}`} class="w-full h-full object-cover" />
-              <span class="absolute bottom-3 left-3 bg-[#181412]/80 backdrop-blur-md text-[#f36e21] text-[10px] font-bold px-3 py-1 rounded-full border border-[#f36e21]/30">
-                Image {index + 1} of {study.images.length}
+              <span class="absolute bottom-3 left-3 bg-peat/85 backdrop-blur-md text-signal font-mono text-[10px] font-bold px-3 py-1 rounded border border-hairline">
+                {index + 1} / {study.images.length}
               </span>
             </div>
           ))}
         </div>
 
-        <!-- Previous Button -->
-        <button id="prev-btn" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#181412]/80 border border-[#f36e21]/40 text-[#f36e21] flex items-center justify-center opacity-80 hover:opacity-100 hover:bg-[#f36e21] hover:text-[#181412] transition-all">
+        <button id="prev-btn" type="button" aria-label="Previous image" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-peat/85 border border-hairline text-chalk flex items-center justify-center hover:bg-signal hover:text-ink transition-all">
           <i class="fa-solid fa-chevron-left text-sm"></i>
         </button>
 
-        <!-- Next Button -->
-        <button id="next-btn" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#181412]/80 border border-[#f36e21]/40 text-[#f36e21] flex items-center justify-center opacity-80 hover:opacity-100 hover:bg-[#f36e21] hover:text-[#181412] transition-all">
+        <button id="next-btn" type="button" aria-label="Next image" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-peat/85 border border-hairline text-chalk flex items-center justify-center hover:bg-signal hover:text-ink transition-all">
           <i class="fa-solid fa-chevron-right text-sm"></i>
         </button>
 
-        <!-- Pagination Dots -->
-        <div class="absolute bottom-3 right-3 flex items-center gap-1.5 bg-[#181412]/80 backdrop-blur-md px-3 py-1.5 rounded-full border border-[#3a312c]">
+        <div class="absolute bottom-3 right-3 flex items-center gap-1.5 bg-peat/85 backdrop-blur-md px-3 py-1.5 rounded-full border border-hairline">
           {study.images.map((_, index) => (
-            <button data-index={index} class="dot w-2 h-2 rounded-full bg-slate-600 transition-all"></button>
+            <button type="button" data-index={index} aria-label={`Slide ${index + 1}`} class="dot w-2 h-2 rounded-full bg-muted/50 transition-all"></button>
           ))}
         </div>
       </div>
 
-      <!-- Detail Content -->
-      <div class="space-y-6 text-slate-300 text-sm leading-relaxed bg-[#241e1b] border border-[#3a312c] p-6 sm:p-8 rounded-3xl">
+      <!-- Build Breakdown -->
+      <div class="space-y-6 text-muted text-sm leading-relaxed bg-charcoal border border-hairline p-6 sm:p-8 rounded-2xl">
         <div class="space-y-2">
-          <h2 class="font-heading font-black text-xl text-[#fdf6e2]">Background & Requirements</h2>
+          <h2 class="font-heading font-extrabold text-2xl uppercase text-chalk">Background &amp; Requirements</h2>
           <p>{study.challenge}</p>
         </div>
 
-        <hr class="border-[#3a312c]" />
+        <hr class="border-hairline" />
 
         <div class="space-y-3">
-          <h2 class="font-heading font-black text-xl text-[#fdf6e2]">Work Carried Out</h2>
+          <h2 class="font-heading font-extrabold text-2xl uppercase text-chalk">Work Carried Out</h2>
           <ul class="space-y-2">
             {study.results.map((item) => (
-              <li class="flex items-start gap-2 text-xs sm:text-sm text-slate-200">
-                <i class="fa-solid fa-circle-check text-[#f36e21] mt-1 shrink-0"></i>
+              <li class="flex items-start gap-2.5 text-sm text-chalk/90">
+                <i class="fa-solid fa-check text-signal mt-1 shrink-0"></i>
                 <span>{item}</span>
               </li>
             ))}
           </ul>
         </div>
 
-        <hr class="border-[#3a312c]" />
+        <hr class="border-hairline" />
 
-        <!-- Verified Review Quote -->
-        <div class="p-6 bg-[#181412] border border-[#f36e21]/30 rounded-2xl space-y-3">
-          <div class="flex items-center gap-1 text-[#f36e21] text-xs">
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <span class="text-slate-400 ml-2 font-bold text-[11px]">Verified Customer Review</span>
+        <div class="p-6 bg-peat border border-hairline rounded-xl space-y-3">
+          <div class="flex items-center gap-1 text-signal text-xs">
+            ★★★★★ <span class="text-muted ml-2 font-mono text-[10px] uppercase">Verified Customer Review</span>
           </div>
-          <blockquote class="text-slate-200 italic text-xs sm:text-sm leading-relaxed">
+          <blockquote class="text-chalk italic text-sm leading-relaxed">
             "{study.solution}"
           </blockquote>
-          <span class="block text-[#f36e21] font-bold text-xs">— {study.customer}</span>
+          <span class="block text-signal font-mono font-bold text-xs">— {study.customer}</span>
         </div>
       </div>
 
-      <!-- Doorstep CTA Card -->
-      <div class="p-8 bg-gradient-to-r from-[#241e1b] to-[#181412] border border-[#f36e21]/30 rounded-3xl text-center space-y-4">
-        <h3 class="font-heading font-black text-2xl text-[#fdf6e2]">Need a Similar Upgrade on Your Driveway?</h3>
-        <p class="text-slate-300 text-xs sm:text-sm max-w-lg mx-auto">
-          Martin & Stevie bring fully equipped mobile service vans directly to your home or workplace across Central Scotland.
-        </p>
-        <a href="/contact" class="inline-block py-3.5 px-8 rounded-xl bg-[#f36e21] hover:bg-orange-600 text-[#181412] font-black text-xs uppercase tracking-wider shadow-lg transition-all">
-          Book Your Doorstep Visit
+      <!-- Conversion CTA -->
+      <div class="p-8 bg-chalk text-ink rounded-2xl flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div class="space-y-1 text-center sm:text-left">
+          <h3 class="font-heading font-extrabold text-3xl uppercase leading-none">Need a Similar Upgrade?</h3>
+          <p class="text-sm text-ink/75">Request a callback and we'll price this for your van on your driveway.</p>
+        </div>
+        <a href="/contact" class="px-6 py-3.5 rounded-xl bg-signal hover:bg-orange-500 text-ink font-mono font-bold text-xs uppercase tracking-wider shrink-0">
+          Request Callback
         </a>
       </div>
-
     </div>
   </article>
 
-  <!-- Slider JavaScript Controller -->
   <script>
-    const track = document.getElementById('slider-track') as HTMLElement;
-    const prevBtn = document.getElementById('prev-btn') as HTMLButtonElement;
-    const nextBtn = document.getElementById('next-btn') as HTMLButtonElement;
+    const track = document.getElementById('slider-track') as HTMLElement | null;
+    const prevBtn = document.getElementById('prev-btn') as HTMLButtonElement | null;
+    const nextBtn = document.getElementById('next-btn') as HTMLButtonElement | null;
     const dots = document.querySelectorAll('.dot');
-    
+
     let currentIndex = 0;
     const totalSlides = dots.length;
 
@@ -135,38 +119,22 @@ const { study } = Astro.props;
       if (!track) return;
       currentIndex = index;
       track.style.transform = `translateX(-${currentIndex * 100}%)`;
-      
       dots.forEach((dot, i) => {
-        if (i === currentIndex) {
-          dot.classList.remove('bg-slate-600');
-          dot.classList.add('bg-[#f36e21]', 'w-4');
-        } else {
-          dot.classList.remove('bg-[#f36e21]', 'w-4');
-          dot.classList.add('bg-slate-600');
-        }
+        dot.classList.toggle('bg-signal', i === currentIndex);
+        dot.classList.toggle('w-4', i === currentIndex);
+        dot.classList.toggle('bg-muted/50', i !== currentIndex);
       });
     }
 
-    if (prevBtn && nextBtn) {
-      prevBtn.addEventListener('click', () => {
-        const newIndex = currentIndex === 0 ? totalSlides - 1 : currentIndex - 1;
-        updateSlider(newIndex);
-      });
-
-      nextBtn.addEventListener('click', () => {
-        const newIndex = currentIndex === totalSlides - 1 ? 0 : currentIndex + 1;
-        updateSlider(newIndex);
-      });
-
+    if (prevBtn && nextBtn && totalSlides > 0) {
+      prevBtn.addEventListener('click', () => updateSlider(currentIndex === 0 ? totalSlides - 1 : currentIndex - 1));
+      nextBtn.addEventListener('click', () => updateSlider(currentIndex === totalSlides - 1 ? 0 : currentIndex + 1));
       dots.forEach((dot) => {
         dot.addEventListener('click', (e) => {
-          const target = e.target as HTMLElement;
-          const index = parseInt(target.getAttribute('data-index') || '0');
-          updateSlider(index);
+          const target = e.currentTarget as HTMLElement;
+          updateSlider(parseInt(target.getAttribute('data-index') || '0', 10));
         });
       });
-
-      // Initialise state
       updateSlider(0);
     }
   </script>

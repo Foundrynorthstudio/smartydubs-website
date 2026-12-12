@@ -1,201 +1,83 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import CallbackForm from '../components/CallbackForm.astro';
 ---
 
-<Layout 
-  title="Mobile Campervan Habitation Safety Checks | Smarty Dubs" 
-  description="Doorstep 2-hour habitation safety inspection across Central Scotland. Full LPG gas pressure decay tests, 12V/230V electrical audits, water systems, and safety certificates."
+<Layout
+  title="Mobile Campervan Habitation Checks Scotland | Smarty Dubs"
+  description="Annual mobile campervan habitation safety checks at your driveway across Larbert, Stirling, Falkirk, Edinburgh, Glasgow & Fife. Gas pressure tests, 12V/230V electrical audits & damp checks."
 >
-  <!-- Page Header -->
-  <section class="py-16 border-b border-[#3a312c] bg-gradient-to-b from-[#181412] via-[#241e1b] to-[#181412]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
-      <span class="text-[#f36e21] font-bold text-xs uppercase tracking-widest bg-[#f36e21]/10 px-3.5 py-1.5 rounded-full border border-[#f36e21]/20">
-        Doorstep Safety Inspection • ~2 Hours
-      </span>
-      <h1 class="font-heading text-4xl sm:text-5xl font-black text-[#fdf6e2]">Mobile Habitation Safety Checks</h1>
-      <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto">
-        Complete peace of mind before touring Scotland. Martin & Stevie perform a rigorous 2-hour doorstep inspection covering gas pressure decay, electrical safety, water systems, appliances, and bodywork seals right on your driveway.
-      </p>
-    </div>
-  </section>
-
-  <!-- 3 Main Pillars Section -->
-  <section class="py-16 border-b border-[#3a312c]">
+  <!-- PPC Landing Hero + Anchored Callback Form -->
+  <section class="py-14 md:py-20 border-b border-hairline tech-grid">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid md:grid-cols-3 gap-8">
-        
-        <!-- Pillar 1 -->
-        <div class="bg-[#241e1b] border border-[#3a312c] p-6 rounded-2xl space-y-4">
-          <div class="w-12 h-12 rounded-xl bg-[#f36e21]/10 border border-[#f36e21]/30 text-[#f36e21] flex items-center justify-center text-2xl">
-            <i class="fa-solid fa-fire-burner"></i>
-          </div>
-          <h3 class="font-heading font-bold text-xl text-[#fdf6e2]">Gas Decay Test</h3>
-          <p class="text-slate-400 text-xs leading-relaxed">
-            We check your camper van's gas lines to perform a pressure decay test, catching subtle leaks before they become hazards.
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-7 space-y-6">
+          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-moss/50 border border-moss font-mono text-[10px] uppercase tracking-widest text-chalk">
+            <span class="w-1.5 h-1.5 rounded-full bg-signal"></span>
+            Annual Driveway Safety Inspection · Central Scotland
+          </span>
+          <h1 class="font-heading font-extrabold text-5xl sm:text-6xl uppercase text-chalk leading-[0.95]">
+            Mobile Habitation <span class="text-signal">Safety Checks</span>
+          </h1>
+          <p class="text-muted text-base sm:text-lg leading-relaxed max-w-2xl">
+            Protect your campervan, your warranty, and everyone sleeping inside it—without taking a day off work to visit a workshop. We carry out full habitation safety audits directly on your driveway.
           </p>
-          <ul class="text-xs text-slate-300 space-y-1.5 font-medium pt-2">
-            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#f36e21]"></i> Pressure drop testing</li>
-            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#f36e21]"></i> Regulator & date-stamped hose check</li>
-            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#f36e21]"></i> Flame failure device verification</li>
-          </ul>
+
+          <div class="grid sm:grid-cols-2 gap-4 pt-2">
+            <div class="p-4 rounded-xl bg-charcoal border border-hairline space-y-1">
+              <span class="font-mono text-[10px] uppercase text-signal font-bold">01 · Gas Safety</span>
+              <strong class="block text-chalk text-sm">Pressure Decay &amp; Leak-Down</strong>
+              <p class="text-xs text-muted">Regulator check, manifold &amp; hose age inspection, flame failure devices, and drop-out vents.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-charcoal border border-hairline space-y-1">
+              <span class="font-mono text-[10px] uppercase text-signal font-bold">02 · Electrics</span>
+              <strong class="block text-chalk text-sm">12V Leisure &amp; 230V Mains</strong>
+              <p class="text-xs text-muted">Battery health, split-charge/DC-DC output, RCD trip testing, and consumer unit safety.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-charcoal border border-hairline space-y-1">
+              <span class="font-mono text-[10px] uppercase text-signal font-bold">03 · Water &amp; Appliances</span>
+              <strong class="block text-chalk text-sm">Pumps, Taps, Hob &amp; Heater</strong>
+              <p class="text-xs text-muted">Full operational test of diesel heaters, fridges, water pumps, and waste plumbing.</p>
+            </div>
+            <div class="p-4 rounded-xl bg-charcoal border border-hairline space-y-1">
+              <span class="font-mono text-[10px] uppercase text-signal font-bold">04 · Body &amp; Seals</span>
+              <strong class="block text-chalk text-sm">Damp &amp; Pop-Top Inspection</strong>
+              <p class="text-xs text-muted">Moisture readings around windows, roof seals, and pop-top canvas/latches.</p>
+            </div>
+          </div>
         </div>
 
-        <!-- Pillar 2 -->
-        <div class="bg-[#241e1b] border border-[#3a312c] p-6 rounded-2xl space-y-4">
-          <div class="w-12 h-12 rounded-xl bg-[#f36e21]/10 border border-[#f36e21]/30 text-[#f36e21] flex items-center justify-center text-2xl">
-            <i class="fa-solid fa-bolt"></i>
-          </div>
-          <h3 class="font-heading font-bold text-xl text-[#fdf6e2]">12V & 230V Electrical Safety</h3>
-          <p class="text-slate-400 text-xs leading-relaxed">
-            Full testing of both 12V DC leisure circuits and 230V AC mains hookups to protect your leisure battery, electronics, and passengers.
-          </p>
-          <ul class="text-xs text-slate-300 space-y-1.5 font-medium pt-2">
-            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#f36e21]"></i> RCD & breaker trip speed tests</li>
-            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#f36e21]"></i> Socket polarity & earth bonding</li>
-            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#f36e21]"></i> Leisure battery state of health check</li>
-          </ul>
+        <div class="lg:col-span-5">
+          <CallbackForm
+            formId="habitation-callback"
+            heading="Book Your Habitation Check"
+            subheading="Leave your postcode and van model—we'll call you back with our next available driveway slot."
+            defaultService="Mobile Habitation Safety Check"
+            compact={true}
+            ctaLabel="Request Habitation Callback"
+          />
         </div>
-
-        <!-- Pillar 3 -->
-        <div class="bg-[#241e1b] border border-[#3a312c] p-6 rounded-2xl space-y-4">
-          <div class="w-12 h-12 rounded-xl bg-[#f36e21]/10 border border-[#f36e21]/30 text-[#f36e21] flex items-center justify-center text-2xl">
-            <i class="fa-solid fa-faucet-drip"></i>
-          </div>
-          <h3 class="font-heading font-bold text-xl text-[#fdf6e2]">Water & Appliance Audit</h3>
-          <p class="text-slate-400 text-xs leading-relaxed">
-            Operational check of interior utilities including fresh/waste water pumps, taps, fridge cooling efficiency, diesel heater shut-offs, and alarm sensors.
-          </p>
-          <ul class="text-xs text-slate-300 space-y-1.5 font-medium pt-2">
-            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#f36e21]"></i> Fresh & waste water leak tests and cleaning</li>
-            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#f36e21]"></i> Refrigerator function check</li>
-            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-[#f36e21]"></i> CO & smoke detector operational test if installed</li>
-          </ul>
-        </div>
-
       </div>
     </div>
   </section>
 
-  <!-- Detailed 25+ Point Checklist Grid -->
-  <section class="py-16 border-b border-[#3a312c] bg-[#181412]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-      <div class="text-center max-w-3xl mx-auto space-y-2">
-        <h2 class="font-heading text-3xl font-black text-[#fdf6e2]">What Is Included In Your Habitation Check?</h2>
-        <p class="text-slate-400 text-xs sm:text-sm">
-          Here is the full breakdown of everything Martin & Stevie inspect during your doorstep visit. You receive an official written Habitation Safety Certificate upon completion.
-        </p>
+  <!-- Why Annual Checks Matter (Alpine Chalk Band) -->
+  <section class="py-14 bg-chalk text-ink">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-8">
+      <div class="space-y-2">
+        <span class="font-mono text-[10px] uppercase tracking-widest text-ink/60 font-bold">Peace of Mind</span>
+        <h2 class="font-heading font-extrabold text-2xl uppercase">Safe Off-Grid Sleeping</h2>
+        <p class="text-sm text-ink/80 leading-relaxed">Road vibration loosens gas fittings and electrical terminals over time. Annual testing catches invisible leaks before your next Highland trip.</p>
       </div>
-
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 text-xs">
-        
-        <!-- LPG Gas System -->
-        <div class="bg-[#241e1b] border border-[#3a312c] p-6 rounded-2xl space-y-3">
-          <h3 class="font-heading font-bold text-base text-[#f36e21] flex items-center gap-2">
-            <i class="fa-solid fa-fire"></i> Gas System
-          </h3>
-          <ul class="space-y-2 text-slate-300">
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Gas line decay test</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> High-pressure hose date-stamp & condition check</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Gas regulator operation & age inspection</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Hob & burner flame failure device (FFD) test</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Gas locker ventilation & drop-vent check</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Pipework security & copper line isolation valves</li>
-          </ul>
-        </div>
-
-        <!-- 12V DC Electrics -->
-        <div class="bg-[#241e1b] border border-[#3a312c] p-6 rounded-2xl space-y-3">
-          <h3 class="font-heading font-bold text-base text-[#f36e21] flex items-center gap-2">
-            <i class="fa-solid fa-car-battery"></i> 12V DC Electrics
-          </h3>
-          <ul class="space-y-2 text-slate-300">
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Leisure battery state of health & voltage drop test</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> DC-DC alternator charging check</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Solar panel output & MPPT controller audit</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> 12V fuse box rating, wiring & busbar security</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Interior LED lighting, USB ports & 12V sockets</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Control panel / battery monitor calibration</li>
-          </ul>
-        </div>
-
-        <!-- 230V Mains Electrics -->
-        <div class="bg-[#241e1b] border border-[#3a312c] p-6 rounded-2xl space-y-3">
-          <h3 class="font-heading font-bold text-base text-[#f36e21] flex items-center gap-2">
-            <i class="fa-solid fa-plug"></i> 230V Mains Electrics
-          </h3>
-          <ul class="space-y-2 text-slate-300">
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> RCD breaker test button & trip speed test</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Mains inlet socket condition & earthing bond</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> 230V socket polarity & earth continuity checks</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> 230V mains battery charger operational test</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Inverter transfer switch & earth bond verification</li>
-          </ul>
-        </div>
-
-        <!-- Water & Plumbing -->
-        <div class="bg-[#241e1b] border border-[#3a312c] p-6 rounded-2xl space-y-3">
-          <h3 class="font-heading font-bold text-base text-[#f36e21] flex items-center gap-2">
-            <i class="fa-solid fa-water"></i> Water & Plumbing
-          </h3>
-          <ul class="space-y-2 text-slate-300">
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Submersible or pressure water pump flow test</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Freshwater tank cleaning</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Sink tap microswitch & cartridge leak check</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Waste water drain lines, traps & underside routing</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Water heater (if fitted) pressure & burn test</li>
-          </ul>
-        </div>
-
-        <!-- Heating & Life Safety -->
-        <div class="bg-[#241e1b] border border-[#3a312c] p-6 rounded-2xl space-y-3">
-          <h3 class="font-heading font-bold text-base text-[#f36e21] flex items-center gap-2">
-            <i class="fa-solid fa-shield-cat"></i> Heating & Life Safety
-          </h3>
-          <ul class="space-y-2 text-slate-300">
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Diesel night heater start-up, ducting & shut-off test</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Fridge cooling efficiency test</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Carbon Monoxide (CO) alarm expiry & test button</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Smoke alarm battery & operational verification</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Fire extinguisher gauge pressure & expiry check</li>
-          </ul>
-        </div>
-
-        <!-- Seals, Roof & Hardware -->
-        <div class="bg-[#241e1b] border border-[#3a312c] p-6 rounded-2xl space-y-3">
-          <h3 class="font-heading font-bold text-base text-[#f36e21] flex items-center gap-2">
-            <i class="fa-solid fa-door-closed"></i> Seals, Roof & Hardware
-          </h3>
-          <ul class="space-y-2 text-slate-300">
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Pop-top roof canvas, straps & seal inspection</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Window, skylight & side glass seal integrity check</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Furniture locker hinges, push-button latches & drawers</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Rock and roll, Titan, RiB bed mechanism locking security</li>
-            <li class="flex items-start gap-2"><i class="fa-solid fa-caret-right text-[#f36e21] mt-0.5"></i> Sliding door & tailgate seal condition</li>
-          </ul>
-        </div>
-
+      <div class="space-y-2">
+        <span class="font-mono text-[10px] uppercase tracking-widest text-ink/60 font-bold">Written Record</span>
+        <h2 class="font-heading font-extrabold text-2xl uppercase">Protect Resale Value</h2>
+        <p class="text-sm text-ink/80 leading-relaxed">A documented annual habitation history reassures insurers, converters, and future buyers that your VW Transporter has been properly maintained.</p>
       </div>
-    </div>
-  </section>
-
-  <!-- Official Certificate Callout Banner -->
-  <section class="py-12 bg-gradient-to-r from-[#241e1b] via-[#181412] to-[#241e1b] border-b border-[#3a312c]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row items-center justify-between gap-6 p-6 rounded-2xl bg-[#181412]/80 border border-[#f36e21]/30">
-        <div class="flex items-center gap-4 text-center md:text-left">
-          <div class="w-16 h-16 rounded-2xl bg-[#f36e21]/10 border border-[#f36e21]/30 text-[#f36e21] flex items-center justify-center text-3xl shrink-0 hidden sm:flex">
-            <i class="fa-solid fa-file-contract"></i>
-          </div>
-          <div>
-            <h3 class="font-heading font-black text-xl text-[#fdf6e2]">Habitation Certificate Provided</h3>
-            <p class="text-xs sm:text-sm text-slate-300 mt-1">
-              Upon completing your 2-hour doorstep check, Martin or Stevie provides a written Habitation Safety Certificate detailing all test results, and battery health logs for your records.
-            </p>
-          </div>
-        </div>
-        <a href="/contact" class="px-6 py-3.5 rounded-xl bg-[#f36e21] hover:bg-orange-600 text-[#181412] font-extrabold text-xs uppercase tracking-wider shrink-0 w-full md:w-auto text-center">
-          Book Doorstep Habitation Check
-        </a>
+      <div class="space-y-2">
+        <span class="font-mono text-[10px] uppercase tracking-widest text-ink/60 font-bold">All Models</span>
+        <h2 class="font-heading font-extrabold text-2xl uppercase">VW T5–T6.1 &amp; Beyond</h2>
+        <p class="text-sm text-ink/80 leading-relaxed">While we specialise in VW Transporters, we also carry out mobile habitation checks on Ford Transits, Sprinters, Crafters, and motorhomes.</p>
       </div>
     </div>
   </section>

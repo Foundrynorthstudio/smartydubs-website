@@ -1,1 +1,65 @@
-@import "tailwindcss";@layer base {:root {--color-brand-500: #f36e21;--color-brand-dark: #181412;--color-brand-card: #241e1b;--color-brand-border: #3a312c;--color-brand-cream: #fdf6e2;}body {background-color: #181412;color: #f1f5f9;font-family: 'Inter', sans-serif;}h1, h2, h3, h4, h5, h6 {font-family: 'Montserrat', sans-serif;}}
+@import "tailwindcss";
+
+@theme {
+  --color-peat: #121514;
+  --color-charcoal: #1B201E;
+  --color-chalk: #F4F2EC;
+  --color-hairline: #2D3532;
+  --color-signal: #F36E21;
+  --color-moss: #2E4A3B;
+  --color-ink: #141716;
+  --color-muted: #9CA8A3;
+
+  --font-display: 'Barlow Condensed', 'Montserrat', sans-serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+@layer base {
+  :root {
+    --color-brand-500: #F36E21;
+    --color-brand-dark: #121514;
+    --color-brand-card: #1B201E;
+    --color-brand-border: #2D3532;
+    --color-brand-cream: #F4F2EC;
+  }
+
+  html {
+    background-color: #121514;
+    color: #F4F2EC;
+    font-family: 'Inter', system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #121514;
+    color: #F4F2EC;
+    padding-bottom: calc(4.5rem + env(safe-area-inset-bottom, 0px));
+  }
+
+  @media (min-width: 768px) {
+    body {
+      padding-bottom: 0;
+    }
+  }
+
+  h1, h2, h3, .font-heading {
+    font-family: 'Barlow Condensed', 'Montserrat', sans-serif;
+    letter-spacing: -0.01em;
+  }
+}
+
+.tech-grid {
+  background-image:
+    linear-gradient(to right, rgba(244, 242, 236, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(244, 242, 236, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

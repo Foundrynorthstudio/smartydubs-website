@@ -1,306 +1,348 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import CallbackForm from '../components/CallbackForm.astro';
 ---
 
-<Layout description="Scotland's dedicated Mobile VW Transporter (T5, T5.1, T6, T6.1) specialist based in Larbert. We come directly to your door across Stirling, Falkirk, Edinburgh, Glasgow & Central Scotland." title="Smarty Dubs | Mobile VW Transporter Specialist | Larbert & Central Scotland">
-  <!-- Hero Section -->
-  <section class="relative py-16 md:py-24 border-b border-[#3a312c] overflow-hidden">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-12 gap-12 items-center">
-        
-        <!-- Left Hero Content -->
-        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
-          
-          <!-- Mobile USP Badge -->
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#241e1b] border border-[#f36e21]/40 text-[#fdf6e2] text-xs font-bold">
-            <span class="w-2.5 h-2.5 rounded-full bg-[#f36e21] animate-pulse"></span>
-            Mobile VW Transporter Specialist • We Come To Your Door Across Scotland
+<Layout
+  title="Smarty Dubs | Mobile VW Transporter Specialist | Habitation Checks & Off-Grid Upgrades Scotland"
+  description="Built for the Highlands, serviced on your driveway. Mobile VW Transporter (T5–T6.1) habitation checks, off-grid lithium & solar retrofits, diesel heaters, and conversion servicing across Central Scotland."
+>
+  <!-- Hero Section + Inline Callback Funnel -->
+  <section class="relative overflow-hidden border-b border-hairline tech-grid">
+    <div class="absolute inset-0 pointer-events-none">
+      <img
+        src="/hero-transporter.jpg"
+        alt="Two grey VW T6.1 camper vans parked on a Scottish Highland hillside"
+        class="w-full h-full object-cover object-[center_60%]"
+        loading="eager"
+        fetchpriority="high"
+        onerror="this.style.display='none';"
+      />
+      <div class="absolute inset-0 bg-gradient-to-b from-peat/80 via-peat/70 to-peat md:hidden"></div>
+      <div class="absolute inset-0 hidden md:block bg-gradient-to-r from-peat/95 via-peat/60 to-peat/25"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-peat via-transparent to-peat/40"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20 lg:py-24">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <!-- Left Editorial Copy -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-moss/50 border border-moss text-chalk font-mono text-[10px] sm:text-[11px] uppercase tracking-widest">
+            <span class="w-2 h-2 rounded-full bg-signal"></span>
+            Mobile Overlanding Workshop · Larbert &amp; Central Scotland
           </div>
 
-          <h1 class="font-heading text-3xl sm:text-5xl lg:text-6xl font-black text-[#fdf6e2] leading-tight tracking-tight">
-            Scotland's Mobile <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#f36e21] via-amber-400 to-orange-500">VW Transporter</span> Specialist.
+          <h1 class="font-heading font-extrabold text-5xl sm:text-6xl lg:text-7xl uppercase text-chalk leading-[0.95] tracking-tight">
+            Built for the Highlands.<br />
+            <span class="text-signal">Serviced on your driveway.</span>
           </h1>
 
-          <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-            No hassle taking your campervan to a workshop. Based in Larbert, we bring our equipped mobile service vehicle directly to your driveway or workplace. Specialised upgrades, maintenance, off-grid electrics & solar, Fiamma awnings, diesel heaters, and habitation safety checks done at your door.
+          <p class="text-muted text-base sm:text-lg max-w-2xl leading-relaxed">
+            No workshop drop-offs or waiting lists. Martin &amp; Stevie bring a fully equipped mobile VW Transporter workshop directly to your home or workplace—delivering off-grid lithium &amp; solar systems, diesel night heaters, annual habitation checks, and conversion servicing across Central Scotland.
           </p>
 
-          <!-- Specialized Vehicle Focus Bar -->
-          <div class="bg-[#241e1b]/90 border border-[#3a312c] p-3.5 rounded-2xl flex flex-col gap-2">
-            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 text-xs font-bold text-slate-300">
-              <span class="text-[#f36e21] uppercase tracking-widest text-[11px]"><i class="fa-solid fa-circle-check mr-1"></i> Dedicated VW Transporter Models:</span>
-              <span class="bg-[#181412] px-3 py-1 rounded border border-[#3a312c] text-[#fdf6e2] font-mono">VW T6.1</span>
-              <span class="bg-[#181412] px-3 py-1 rounded border border-[#3a312c] text-[#fdf6e2] font-mono">VW T6</span>
-              <span class="bg-[#181412] px-3 py-1 rounded border border-[#3a312c] text-[#fdf6e2] font-mono">VW T5.1</span>
-              <span class="bg-[#181412] px-3 py-1 rounded border border-[#3a312c] text-[#fdf6e2] font-mono">VW T5</span>
+          <!-- Technical Vehicle Focus Pills -->
+          <div class="flex flex-wrap items-center gap-2 pt-1 font-mono text-[11px]">
+            <span class="text-signal uppercase tracking-wider font-bold mr-1">Dedicated Platforms:</span>
+            <span class="px-2.5 py-1 rounded bg-charcoal border border-hairline text-chalk">VW T6.1</span>
+            <span class="px-2.5 py-1 rounded bg-charcoal border border-hairline text-chalk">VW T6</span>
+            <span class="px-2.5 py-1 rounded bg-charcoal border border-hairline text-chalk">VW T5.1</span>
+            <span class="px-2.5 py-1 rounded bg-charcoal border border-hairline text-chalk">VW T5</span>
+            <span class="px-2.5 py-1 rounded bg-moss/30 border border-moss/60 text-chalk">+ All Camper Models</span>
+          </div>
+
+          <!-- Secondary Proof & Navigation -->
+          <div class="flex flex-wrap items-center gap-5 pt-2 text-xs font-mono">
+            <div class="flex items-center gap-2 text-chalk">
+              <span class="text-signal">★★★★★</span>
+              <span>5.0 Rated Scottish Specialist</span>
             </div>
-            <p class="text-xs text-slate-400 italic text-center lg:text-left">But we work on other camper models too!</p>
-          </div>
-
-          <!-- Mobile Service Coverage Callout -->
-          <div class="flex items-center justify-center lg:justify-start gap-2 text-xs text-slate-400">
-            <i class="fa-solid fa-location-dot text-[#f36e21]"></i>
-            <span>Based in <strong>Larbert</strong>. Serving Stirling, Falkirk, Edinburgh, Glasgow, Fife, Clackmannanshire & Central Belt.</span>
-          </div>
-
-          <!-- CTAs -->
-          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
-            <a href="/contact" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-[#f36e21] to-orange-600 hover:from-orange-500 hover:to-orange-700 text-[#181412] font-black text-xs uppercase tracking-wider shadow-xl transition-all text-center flex items-center justify-center gap-2">
-              <i class="fa-solid fa-truck-fast"></i> Book Doorstep Mobile Visit
-            </a>
-            <a href="/services" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-[#241e1b] hover:bg-slate-800 border border-[#3a312c] text-[#fdf6e2] font-bold text-xs uppercase tracking-wider transition-all text-center flex items-center justify-center gap-2">
-              <i class="fa-solid fa-images text-[#f36e21]"></i> View Services
+            <span class="text-hairline">|</span>
+            <a href="/casestudies" class="text-muted hover:text-chalk transition-colors inline-flex items-center gap-1.5">
+              View Driveway Builds <i class="fa-solid fa-arrow-right text-[10px] text-signal"></i>
             </a>
           </div>
-
         </div>
 
-        <!-- Right Hero Image -->
+        <!-- Right High-Converting Callback Capture -->
         <div class="lg:col-span-5">
-          <div class="relative mx-auto max-w-md lg:max-w-none">
-            <div class="absolute -inset-1 rounded-3xl bg-gradient-to-r from-[#f36e21] to-orange-600 opacity-25 blur-lg"></div>
-            <div class="relative rounded-3xl bg-[#241e1b] border border-[#3a312c] p-4 shadow-2xl space-y-4">
-              
-              <div class="relative h-64 sm:h-72 rounded-2xl overflow-hidden border border-[#3a312c] bg-slate-900">
-                <img src="/hero-transporter.jpg" 
-                     alt="Mobile VW Transporter Upgrade Scotland" 
-                     class="w-full h-full object-cover" 
-                     onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=1000&q=80';" />
-                <div class="absolute inset-0 bg-gradient-to-t from-[#181412]/90 via-transparent to-transparent"></div>
-                <div class="absolute bottom-3 left-3 right-3 flex justify-between items-end text-xs">
-                  <span class="bg-[#f36e21] text-[#181412] font-black px-2.5 py-1 rounded uppercase tracking-widest text-[10px]">
-                    <i class="fa-solid fa-house-user mr-1"></i> Driveway Service
-                  </span>
-                  <span class="text-slate-200 font-semibold"><i class="fa-solid fa-star text-amber-400 mr-1"></i> 5.0 Rated Specialist</span>
-                </div>
-              </div>
-
-              <div class="grid grid-cols-3 gap-2 text-center text-xs">
-                <div class="p-3 bg-[#181412] rounded-xl border border-[#3a312c]">
-                  <i class="fa-solid fa-van-shuttle text-[#f36e21] text-lg mb-1 block"></i>
-                  <strong class="text-[#fdf6e2] block text-[11px]">VW T5 - T6.1</strong>
-                  <span class="text-[10px] text-slate-400">Transporter Only</span>
-                </div>
-                <div class="p-3 bg-[#181412] rounded-xl border border-[#3a312c]">
-                  <i class="fa-solid fa-house-chimney text-[#f36e21] text-lg mb-1 block"></i>
-                  <strong class="text-[#fdf6e2] block text-[11px]">At Your Door</strong>
-                  <span class="text-[10px] text-slate-400">Driveway Service</span>
-                </div>
-                <div class="p-3 bg-[#181412] rounded-xl border border-[#3a312c]">
-                  <i class="fa-solid fa-solar-panel text-[#f36e21] text-lg mb-1 block"></i>
-                  <strong class="text-[#fdf6e2] block text-[11px]">Off-Grid Power</strong>
-                  <span class="text-[10px] text-slate-400">Lithium & Solar</span>
-                </div>
-              </div>
-
-            </div>
-          </div>
+          <CallbackForm
+            formId="hero-callback"
+            heading="Request a Callback"
+            subheading="Tell us what your camper needs—we'll call you back with availability and a clear quote."
+            compact={true}
+            ctaLabel="Book My Callback"
+          />
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- Dedicated Vehicle Notice Banner -->
-  <section class="py-12 bg-gradient-to-r from-[#241e1b] via-[#181412] to-[#241e1b] border-b border-[#3a312c]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row items-center justify-between gap-6 p-6 rounded-2xl bg-[#181412]/80 border border-[#f36e21]/30">
-        <div class="flex items-center gap-4 text-center md:text-left">
-          <div class="w-16 h-16 rounded-2xl bg-[#f36e21]/10 border border-[#f36e21]/30 text-[#f36e21] flex items-center justify-center text-3xl shrink-0 hidden sm:flex">
-            <i class="fa-solid fa-circle-check"></i>
-          </div>
-          <div>
-            <h3 class="font-heading font-black text-xl text-[#fdf6e2]">Specialists on Volkswagen Transporters (T6.1, T6, T5.1 & T5)</h3>
-            <p class="text-xs sm:text-sm text-slate-300 mt-1">
-              By focusing on Transporters from T5 up to T6.1 models, our mobile service van carries specialised diagnostic software, exact-fit hardware, and bespoke components specifically for your van. We do however work on other camper models, so please get in touch if your camper is not a VW.
-            </p>
-          </div>
+  <!-- Alpine Chalk Technical Spec Band (Hymer / Patagonia Contrast) -->
+  <section class="bg-chalk text-ink border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-7">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 font-mono">
+        <div class="space-y-1">
+          <span class="text-[10px] uppercase tracking-widest text-ink/60 block">01 · Convenience</span>
+          <strong class="text-sm sm:text-base font-bold uppercase block">Doorstep Workshop</strong>
+          <span class="text-[11px] text-ink/70 block">Stirling, Falkirk, Edinburgh &amp; Glasgow</span>
         </div>
-        <a href="/contact" class="px-6 py-3 rounded-xl bg-[#f36e21] hover:bg-orange-600 text-[#181412] font-extrabold text-xs uppercase tracking-wider shrink-0 w-full md:w-auto text-center">
-          Check Driveway Availability
+        <div class="space-y-1">
+          <span class="text-[10px] uppercase tracking-widest text-ink/60 block">02 · Off-Grid Spec</span>
+          <strong class="text-sm sm:text-base font-bold uppercase block">Lithium &amp; Solar</strong>
+          <span class="text-[11px] text-ink/70 block">LiFePO4, MPPT &amp; DC-DC systems</span>
+        </div>
+        <div class="space-y-1">
+          <span class="text-[10px] uppercase tracking-widest text-ink/60 block">03 · Annual Safety</span>
+          <strong class="text-sm sm:text-base font-bold uppercase block">Habitation Checks</strong>
+          <span class="text-[11px] text-ink/70 block">Gas, 12V/230V, damp &amp; water audits</span>
+        </div>
+        <div class="space-y-1">
+          <span class="text-[10px] uppercase tracking-widest text-ink/60 block">04 · Precision</span>
+          <strong class="text-sm sm:text-base font-bold uppercase block">VW Diagnostics</strong>
+          <span class="text-[11px] text-ink/70 block">Exact-fit T5–T6.1 hardware</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-Pillar Service Funnel (Horizontal Swipe Deck on Mobile, 3-Col Grid on Desktop) -->
+  <section class="py-16 md:py-24 border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div class="space-y-2 max-w-2xl">
+          <span class="font-mono text-[11px] uppercase tracking-widest text-signal font-bold">Core Doorstep Services</span>
+          <h2 class="font-heading font-extrabold text-4xl sm:text-5xl uppercase text-chalk leading-none">
+            Engineered for Off-Grid Leisure
+          </h2>
+        </div>
+        <a href="/services" class="font-mono text-xs uppercase tracking-wider text-chalk hover:text-signal inline-flex items-center gap-2">
+          Explore All Services <i class="fa-solid fa-arrow-right text-signal"></i>
         </a>
       </div>
+
+      <div class="flex md:grid md:grid-cols-3 gap-5 overflow-x-auto no-scrollbar snap-x snap-mandatory -mx-4 px-4 md:mx-0 md:px-0 pb-2">
+        <!-- Pillar 1 -->
+        <article class="min-w-[84vw] sm:min-w-[360px] md:min-w-0 snap-start bg-charcoal border border-hairline rounded-2xl p-7 flex flex-col justify-between space-y-6 hover:border-signal/60 transition-colors">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between font-mono text-[11px]">
+              <span class="text-signal font-bold uppercase tracking-widest">01 · Annual Safety</span>
+              <i class="fa-solid fa-shield-halved text-muted text-lg"></i>
+            </div>
+            <h3 class="font-heading font-extrabold text-3xl uppercase text-chalk">Habitation Checks</h3>
+            <p class="text-muted text-sm leading-relaxed">
+              Comprehensive gas pressure decay testing, 12V leisure &amp; 230V mains electrical audits, water system checks, and appliance safety sign-off carried out right on your driveway.
+            </p>
+            <ul class="space-y-1.5 font-mono text-[11px] text-chalk/80 pt-1">
+              <li><i class="fa-solid fa-check text-signal mr-2"></i>Gas Leak-Down Pressure Test</li>
+              <li><i class="fa-solid fa-check text-signal mr-2"></i>12V &amp; 230V Electrical Audit</li>
+              <li><i class="fa-solid fa-check text-signal mr-2"></i>Full Written Safety Report</li>
+            </ul>
+          </div>
+          <div class="pt-4 border-t border-hairline flex items-center justify-between">
+            <a href="/habitation" class="font-mono text-xs uppercase tracking-wider text-chalk hover:text-signal font-bold">
+              View Checklist
+            </a>
+            <a href="/contact?service=habitation" class="px-4 py-2 rounded-lg bg-signal hover:bg-orange-500 text-ink font-mono font-bold text-[11px] uppercase tracking-wider">
+              Book Check
+            </a>
+          </div>
+        </article>
+
+        <!-- Pillar 2 -->
+        <article class="min-w-[84vw] sm:min-w-[360px] md:min-w-0 snap-start bg-charcoal border border-hairline rounded-2xl p-7 flex flex-col justify-between space-y-6 hover:border-signal/60 transition-colors">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between font-mono text-[11px]">
+              <span class="text-signal font-bold uppercase tracking-widest">02 · Off-Grid Power</span>
+              <i class="fa-solid fa-solar-panel text-muted text-lg"></i>
+            </div>
+            <h3 class="font-heading font-extrabold text-3xl uppercase text-chalk">Lithium, Solar &amp; Heating</h3>
+            <p class="text-muted text-sm leading-relaxed">
+              Stay off-grid for days in the Scottish Highlands. Mobile retrofits of LiFePO4 lithium batteries, slimline 200W solar arrays, DC-DC chargers, diesel night heaters, and Fiamma F45s awnings.
+            </p>
+            <ul class="space-y-1.5 font-mono text-[11px] text-chalk/80 pt-1">
+              <li><i class="fa-solid fa-check text-signal mr-2"></i>LiFePO4 + MPPT Solar Retrofits</li>
+              <li><i class="fa-solid fa-check text-signal mr-2"></i>Diesel Night Heaters (4-Season)</li>
+              <li><i class="fa-solid fa-check text-signal mr-2"></i>Fiamma F45s Awning Mounting</li>
+            </ul>
+          </div>
+          <div class="pt-4 border-t border-hairline flex items-center justify-between">
+            <a href="/services" class="font-mono text-xs uppercase tracking-wider text-chalk hover:text-signal font-bold">
+              View Upgrades
+            </a>
+            <a href="/contact?service=solar" class="px-4 py-2 rounded-lg bg-signal hover:bg-orange-500 text-ink font-mono font-bold text-[11px] uppercase tracking-wider">
+              Get Quote
+            </a>
+          </div>
+        </article>
+
+        <!-- Pillar 3 -->
+        <article class="min-w-[84vw] sm:min-w-[360px] md:min-w-0 snap-start bg-charcoal border border-hairline rounded-2xl p-7 flex flex-col justify-between space-y-6 hover:border-signal/60 transition-colors">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between font-mono text-[11px]">
+              <span class="text-signal font-bold uppercase tracking-widest">03 · Maintenance</span>
+              <i class="fa-solid fa-wrench text-muted text-lg"></i>
+            </div>
+            <h3 class="font-heading font-extrabold text-3xl uppercase text-chalk">Conversion Servicing</h3>
+            <p class="text-muted text-sm leading-relaxed">
+              Keep your conversion tight, quiet, and reliable. VW Transporter diagnostics, cab soundproofing &amp; CarPlay audio, cabinetry/appliance repairs, and pre-NC500 touring inspections.
+            </p>
+            <ul class="space-y-1.5 font-mono text-[11px] text-chalk/80 pt-1">
+              <li><i class="fa-solid fa-check text-signal mr-2"></i>VW Fault Diagnostics &amp; Servicing</li>
+              <li><i class="fa-solid fa-check text-signal mr-2"></i>Cab Soundproofing &amp; CarPlay</li>
+              <li><i class="fa-solid fa-check text-signal mr-2"></i>Pre-Trip Highland Readiness</li>
+            </ul>
+          </div>
+          <div class="pt-4 border-t border-hairline flex items-center justify-between">
+            <a href="/services#diagnostics" class="font-mono text-xs uppercase tracking-wider text-chalk hover:text-signal font-bold">
+              Learn More
+            </a>
+            <a href="/contact?service=servicing" class="px-4 py-2 rounded-lg bg-signal hover:bg-orange-500 text-ink font-mono font-bold text-[11px] uppercase tracking-wider">
+              Book Service
+            </a>
+          </div>
+        </article>
+      </div>
     </div>
   </section>
 
-  <!-- Services Grid -->
-  <section id="services" class="py-20 border-b border-[#3a312c]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-      <div class="text-center max-w-3xl mx-auto space-y-3">
-        <span class="text-[#f36e21] font-bold text-xs uppercase tracking-widest bg-[#f36e21]/10 px-3 py-1 rounded-full border border-[#f36e21]/20">
-          Doorstep Services
-        </span>
-        <h2 class="font-heading text-3xl sm:text-4xl font-black text-[#fdf6e2]">What We Bring To Your Driveway</h2>
-        <p class="text-slate-400 text-sm sm:text-base">
-          From annual safety pressure tests to full off-grid lithium and solar retrofits, we come directly to your home or workplace across Central Scotland.
-        </p>
-      </div>
-
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-        <!-- Service 1 -->
-        <div class="bg-[#241e1b] border border-[#3a312c] rounded-2xl overflow-hidden flex flex-col justify-between p-6 space-y-3">
-          <div class="w-12 h-12 rounded-xl bg-[#f36e21]/10 border border-[#f36e21]/30 text-[#f36e21] flex items-center justify-center text-2xl">
-            <i class="fa-solid fa-shield-halved"></i>
-          </div>
-          <h3 class="font-heading font-bold text-xl text-[#fdf6e2]">Mobile Habitation Safety Checks</h3>
-          <p class="text-slate-400 text-xs leading-relaxed">
-            Gas line pressure decay tests, 12V leisure and 230V mains electrical safety testing, water system function and cleaning, and appliance operational audits carried out right outside your home.
-          </p>
-        </div>
-
-        <!-- Service 2 -->
-        <div class="bg-[#241e1b] border border-[#3a312c] rounded-2xl overflow-hidden flex flex-col justify-between p-6 space-y-3">
-          <div class="w-12 h-12 rounded-xl bg-[#f36e21]/10 border border-[#f36e21]/30 text-[#f36e21] flex items-center justify-center text-2xl">
-            <i class="fa-solid fa-solar-panel"></i>
-          </div>
-          <h3 class="font-heading font-bold text-xl text-[#fdf6e2]">Solar & Lithium Retrofits</h3>
-          <p class="text-slate-400 text-xs leading-relaxed">
-            Driveway installation of smart MPPT controllers, LiFePO4 lithium leisure batteries, DC-DC chargers, and pure sine wave inverters tailored specifically to VW Transporters.
-          </p>
-        </div>
-
-        <!-- Service 3 -->
-        <div class="bg-[#241e1b] border border-[#3a312c] rounded-2xl overflow-hidden flex flex-col justify-between p-6 space-y-3">
-          <div class="w-12 h-12 rounded-xl bg-[#f36e21]/10 border border-[#f36e21]/30 text-[#f36e21] flex items-center justify-center text-2xl">
-            <i class="fa-solid fa-umbrella"></i>
-          </div>
-          <h3 class="font-heading font-bold text-xl text-[#fdf6e2]">Fiamma Awnings & Styling</h3>
-          <p class="text-slate-400 text-xs leading-relaxed">
-            Precision mounting of Fiamma F45s cassette awnings using dedicated VW roof rail brackets, side bars, spoilers, splitters, and roof rails fitted right on your driveway.
-          </p>
-        </div>
-
-        <!-- Service 4 -->
-        <div class="bg-[#241e1b] border border-[#3a312c] rounded-2xl overflow-hidden flex flex-col justify-between p-6 space-y-3">
-          <div class="w-12 h-12 rounded-xl bg-[#f36e21]/10 border border-[#f36e21]/30 text-[#f36e21] flex items-center justify-center text-2xl">
-            <i class="fa-solid fa-fire-flame-curved"></i>
-          </div>
-          <h3 class="font-heading font-bold text-xl text-[#fdf6e2]">Diesel Night Heaters</h3>
-          <p class="text-slate-400 text-xs leading-relaxed">
-            Stay warm in all seasons across Scotland. Mobile installation and servicing of top-quality diesel night heaters tapped directly into your VW Transporter fuel tank.
-          </p>
-        </div>
-
-        <!-- Service 5 -->
-        <div class="bg-[#241e1b] border border-[#3a312c] rounded-2xl overflow-hidden flex flex-col justify-between p-6 space-y-3">
-          <div class="w-12 h-12 rounded-xl bg-[#f36e21]/10 border border-[#f36e21]/30 text-[#f36e21] flex items-center justify-center text-2xl">
-            <i class="fa-solid fa-sliders"></i>
-          </div>
-          <h3 class="font-heading font-bold text-xl text-[#fdf6e2]">Audio & Cab Soundproofing</h3>
-          <p class="text-slate-400 text-xs leading-relaxed">
-            Direct-fit VW Transporter speaker retrofits, subwoofers, Apple CarPlay touchscreen head units, reversing cameras, and complete cabin sound dampening insulation at your door.
-          </p>
-        </div>
-
-        <!-- Service 6 -->
-        <div class="bg-[#241e1b] border border-[#3a312c] rounded-2xl overflow-hidden flex flex-col justify-between p-6 space-y-3">
-          <div class="w-12 h-12 rounded-xl bg-[#f36e21]/10 border border-[#f36e21]/30 text-[#f36e21] flex items-center justify-center text-2xl">
-            <i class="fa-solid fa-wrench"></i>
-          </div>
-          <h3 class="font-heading font-bold text-xl text-[#fdf6e2]">Diagnostics & Maintenance</h3>
-          <p class="text-slate-400 text-xs leading-relaxed">
-            Dedicated VW computer fault code scanning, routine maintenance, brake checks, and comprehensive pre-trip checks for Scottish Highlands touring.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Featured Upgrade Highlight -->
-  <section class="py-20 bg-gradient-to-b from-[#181412] via-[#241e1b] to-[#181412] border-b border-[#3a312c]">
+  <!-- Featured Overlanding Case Study -->
+  <section class="py-16 md:py-24 bg-charcoal/50 border-b border-hairline">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-12 gap-10 items-center">
         <div class="lg:col-span-6 space-y-6">
-          <span class="text-[#f36e21] font-bold text-xs uppercase tracking-widest bg-[#f36e21]/10 px-3 py-1 rounded-full border border-[#f36e21]/20">
-            Driveway Installation Case Study
+          <span class="font-mono text-[11px] uppercase tracking-widest text-signal font-bold">
+            Featured Driveway Build · Stirling
           </span>
-          <h2 class="font-heading text-3xl sm:text-4xl font-black text-[#fdf6e2]">
-            Doorstep Upgrade: VW T6.1 Off-Grid Solar & Heating in Stirling
+          <h2 class="font-heading font-extrabold text-4xl sm:text-5xl uppercase text-chalk leading-none">
+            VW T6.1 Off-Grid Solar, Lithium &amp; Heating Retrofit
           </h2>
-          <p class="text-slate-300 text-sm leading-relaxed">
-            Our customer in Stirling wanted complete off-grid power for wild camping on the NC500 without leaving their home. We arrived in our mobile service van and carried out a full lithium battery system installation, ultra-slim 200W solar panel fitting, and a diesel heater install—all directly on their driveway.
+          <p class="text-muted text-sm sm:text-base leading-relaxed">
+            Prepared for four-season wild camping along the NC500 without the customer ever leaving home. Our mobile workshop installed a 200Ah LiFePO4 battery system, ultra-slim 200W solar panel, and a diesel night heater tapped directly into the fuel tank—all on their Stirling driveway.
           </p>
 
-          <div class="grid grid-cols-2 gap-4 text-xs">
-            <div class="p-3.5 bg-[#181412] rounded-xl border border-[#3a312c]">
-              <strong class="text-[#f36e21] block font-bold text-sm">Driveway Install</strong>
-              <span class="text-slate-400">Zero Customer Downtime</span>
+          <div class="grid grid-cols-3 gap-3 font-mono">
+            <div class="p-3.5 rounded-xl bg-peat border border-hairline">
+              <strong class="text-signal text-sm block">200Ah</strong>
+              <span class="text-[10px] text-muted uppercase">LiFePO4 Bank</span>
             </div>
-            <div class="p-3.5 bg-[#181412] rounded-xl border border-[#3a312c]">
-              <strong class="text-[#f36e21] block font-bold text-sm">200Ah Lithium</strong>
-              <span class="text-slate-400">Off-Grid Power System</span>
+            <div class="p-3.5 rounded-xl bg-peat border border-hairline">
+              <strong class="text-signal text-sm block">200W</strong>
+              <span class="text-[10px] text-muted uppercase">MPPT Solar</span>
+            </div>
+            <div class="p-3.5 rounded-xl bg-peat border border-hairline">
+              <strong class="text-signal text-sm block">0 Days</strong>
+              <span class="text-[10px] text-muted uppercase">Workshop Drop-Off</span>
             </div>
           </div>
 
-          <div class="pt-2">
-            <a href="/casestudies" class="px-6 py-3.5 rounded-xl bg-[#f36e21] hover:bg-orange-600 text-[#181412] font-black text-xs uppercase tracking-wider shadow-lg transition-all inline-flex items-center gap-2">
-              View Case Studies <i class="fa-solid fa-arrow-right"></i>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="/casestudies" class="px-6 py-3 rounded-xl bg-chalk hover:bg-white text-ink font-mono font-bold text-xs uppercase tracking-wider transition-colors">
+              View All Case Studies
+            </a>
+            <a href="/contact?service=solar" class="px-6 py-3 rounded-xl border border-hairline bg-peat hover:border-signal text-chalk font-mono font-bold text-xs uppercase tracking-wider transition-colors">
+              Price Similar Upgrade
             </a>
           </div>
         </div>
 
-        <div class="lg:col-span-6">
-          <div class="grid grid-cols-2 gap-4">
-            <div class="rounded-2xl overflow-hidden border border-[#3a312c] h-48 sm:h-56 bg-slate-900">
-              <img src="/home-casestudy-1.jpg" 
-                   alt="Driveway Lithium Install VW T6.1" 
-                   class="w-full h-full object-cover" 
-                   onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=600&q=80';" />
-            </div>
-            <div class="rounded-2xl overflow-hidden border border-[#3a312c] h-48 sm:h-56 bg-slate-900">
-              <img src="/home-casestudy-2.jpg" 
-                   alt="Driveway Awning Install VW Transporter T6.1" 
-                   class="w-full h-full object-cover" 
-                   onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1513311968627-2870ab60d78f?auto=format&fit=crop&w=600&q=80';" />
-            </div>
+        <div class="lg:col-span-6 grid grid-cols-2 gap-4">
+          <div class="rounded-2xl overflow-hidden border border-hairline aspect-[4/5] bg-peat">
+            <img
+              src="/home-casestudy-1.jpg"
+              alt="Driveway Lithium Install VW T6.1"
+              class="w-full h-full object-cover"
+              loading="lazy"
+            />
+          </div>
+          <div class="rounded-2xl overflow-hidden border border-hairline aspect-[4/5] bg-peat">
+            <img
+              src="/home-casestudy-2.jpg"
+              alt="Driveway Awning Install VW Transporter T6.1"
+              class="w-full h-full object-cover"
+              loading="lazy"
+            />
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Testimonials & Reviews -->
-  <section class="py-20 border-b border-[#3a312c]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-12 space-y-2">
-        <div class="text-[#f36e21] text-lg">★★★★★</div>
-        <h2 class="font-heading text-3xl font-black text-[#fdf6e2]">Trusted by Scottish VW Owners</h2>
-        <p class="text-slate-400 text-xs sm:text-sm">Feedback from VW Transporter owners across Larbert, Falkirk, Stirling, Edinburgh, and Glasgow.</p>
+  <!-- Scottish Owner Reviews -->
+  <section class="py-16 md:py-24 border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div class="space-y-2">
+          <span class="font-mono text-[11px] uppercase tracking-widest text-signal font-bold">Verified Feedback</span>
+          <h2 class="font-heading font-extrabold text-4xl sm:text-5xl uppercase text-chalk leading-none">
+            Trusted by Scottish VW Owners
+          </h2>
+        </div>
+        <div class="font-mono text-xs text-muted">
+          <span class="text-signal">★★★★★</span> 5.0 Average · Central Scotland
+        </div>
       </div>
 
       <div class="grid md:grid-cols-3 gap-6">
-        <div class="bg-[#241e1b] p-6 rounded-2xl border border-[#3a312c] space-y-4">
-          <div class="text-[#f36e21] text-sm">★★★★★</div>
-          <p class="text-slate-300 text-xs sm:text-sm italic leading-relaxed">
-            "Having Smarty Dubs come right to my house in Falkirk to perform the habitation check and gas leak down test on my T6.1 was brilliant. Saved me having to drive anywhere!"
-          </p>
-          <div class="pt-2 border-t border-[#3a312c] flex items-center justify-between text-xs">
-            <span class="font-bold text-[#fdf6e2]">Jane Dylan</span>
-            <span class="text-slate-500">VW T6.1 Camper Owner (Falkirk)</span>
+        <blockquote class="bg-charcoal border border-hairline rounded-2xl p-6 flex flex-col justify-between space-y-5">
+          <div class="space-y-3">
+            <div class="text-signal text-xs">★★★★★</div>
+            <p class="text-chalk/90 text-sm leading-relaxed">
+              "Having Smarty Dubs come right to my house in Falkirk to perform the habitation check and gas leak down test on my T6.1 was brilliant. Saved me having to drive anywhere!"
+            </p>
           </div>
-        </div>
+          <footer class="pt-4 border-t border-hairline flex items-center justify-between font-mono text-[11px]">
+            <strong class="text-chalk">Jane Dylan</strong>
+            <span class="text-muted">VW T6.1 · Falkirk</span>
+          </footer>
+        </blockquote>
 
-        <div class="bg-[#241e1b] p-6 rounded-2xl border border-[#3a312c] space-y-4">
-          <div class="text-[#f36e21] text-sm">★★★★★</div>
-          <p class="text-slate-300 text-xs sm:text-sm italic leading-relaxed">
-            "The convenience of mobile fitting is unbeatable. Fitted a Fiamma F45s awning and DC-DC charger on my T5.1 while I worked from home in Stirling."
-          </p>
-          <div class="pt-2 border-t border-[#3a312c] flex items-center justify-between text-xs">
-            <span class="font-bold text-[#fdf6e2]">Emily Johnson</span>
-            <span class="text-slate-500">VW T5.1 Camper Owner (Stirling)</span>
+        <blockquote class="bg-charcoal border border-hairline rounded-2xl p-6 flex flex-col justify-between space-y-5">
+          <div class="space-y-3">
+            <div class="text-signal text-xs">★★★★★</div>
+            <p class="text-chalk/90 text-sm leading-relaxed">
+              "The convenience of mobile fitting is unbeatable. Fitted a Fiamma F45s awning and DC-DC charger on my T5.1 while I worked from home in Stirling."
+            </p>
           </div>
-        </div>
+          <footer class="pt-4 border-t border-hairline flex items-center justify-between font-mono text-[11px]">
+            <strong class="text-chalk">Emily Johnson</strong>
+            <span class="text-muted">VW T5.1 · Stirling</span>
+          </footer>
+        </blockquote>
 
-        <div class="bg-[#241e1b] p-6 rounded-2xl border border-[#3a312c] space-y-4">
-          <div class="text-[#f36e21] text-sm">★★★★★</div>
-          <p class="text-slate-300 text-xs sm:text-sm italic leading-relaxed">
-            "Smarty Dubs sorted out my diesel heater on my driveway in Edinburgh before our Lake District trip. The guys clearly knew VW Transporters inside out. Top class mobile service."
-          </p>
-          <div class="pt-2 border-t border-[#3a312c] flex items-center justify-between text-xs">
-            <span class="font-bold text-[#fdf6e2]">Robert Davidson</span>
-            <span class="text-slate-500">VW T6 California Owner (Edinburgh)</span>
+        <blockquote class="bg-charcoal border border-hairline rounded-2xl p-6 flex flex-col justify-between space-y-5">
+          <div class="space-y-3">
+            <div class="text-signal text-xs">★★★★★</div>
+            <p class="text-chalk/90 text-sm leading-relaxed">
+              "Smarty Dubs sorted out my diesel heater on my driveway in Edinburgh before our trip. The guys clearly knew VW Transporters inside out. Top class mobile service."
+            </p>
           </div>
-        </div>
+          <footer class="pt-4 border-t border-hairline flex items-center justify-between font-mono text-[11px]">
+            <strong class="text-chalk">Robert Davidson</strong>
+            <span class="text-muted">VW T6 California · Edinburgh</span>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom Funnel CTA Band -->
+  <section class="py-16 bg-chalk text-ink">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+      <div class="space-y-2">
+        <span class="font-mono text-[11px] uppercase tracking-widest text-ink/60 font-bold">Ready for your next trip?</span>
+        <h2 class="font-heading font-extrabold text-4xl sm:text-5xl uppercase leading-none">
+          Book Your Driveway Visit Today
+        </h2>
+      </div>
+      <div class="flex flex-col sm:flex-row gap-3 w-full md:w-auto">
+        <a href="/contact" class="px-7 py-4 rounded-xl bg-signal hover:bg-orange-500 text-ink font-mono font-bold text-xs uppercase tracking-wider text-center transition-colors">
+          Request Callback
+        </a>
+        <a href="tel:01324321024" class="px-7 py-4 rounded-xl bg-ink hover:bg-peat text-chalk font-mono font-bold text-xs uppercase tracking-wider text-center transition-colors">
+          Call 01324 321024
+        </a>
       </div>
     </div>
   </section>

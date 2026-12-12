@@ -3,55 +3,55 @@ import Layout from '../layouts/Layout.astro';
 import { caseStudies } from '../data/caseStudies';
 ---
 
-<Layout 
+<Layout
   title="Real Campervan Case Studies & Upgrades | Smarty Dubs"
   description="Explore real mobile campervan upgrades, custom carpentry, soundproofing, and off-grid lithium installs completed across Stirling, Falkirk, Edinburgh & Fife."
 >
-  <!-- Page Header -->
-  <section class="py-16 border-b border-[#3a312c] bg-gradient-to-b from-[#181412] via-[#241e1b] to-[#181412]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
-      <span class="text-[#f36e21] font-bold text-xs uppercase tracking-widest bg-[#f36e21]/10 px-3.5 py-1.5 rounded-full border border-[#f36e21]/20">
-        Doorstep & Workshop Showcase
+  <section class="py-14 md:py-20 border-b border-hairline tech-grid">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+      <span class="font-mono text-[11px] uppercase tracking-widest text-signal font-bold">
+        Doorstep &amp; Workshop Showcase
       </span>
-      <h1 class="font-heading text-4xl sm:text-5xl font-black text-[#fdf6e2]">Real Campervan Case Studies</h1>
-      <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto">
-        See how Martin & Stevie transform, maintain, and upgrade campervans across Central Scotland—with verified customer reviews and build breakdowns.
+      <h1 class="font-heading font-extrabold text-5xl sm:text-6xl uppercase text-chalk leading-[0.95]">
+        Real Campervan <span class="text-signal">Case Studies</span>
+      </h1>
+      <p class="text-muted text-base sm:text-lg max-w-2xl leading-relaxed">
+        See how Martin &amp; Stevie transform, maintain, and upgrade campervans across Central Scotland—with verified customer reviews and build breakdowns.
       </p>
     </div>
   </section>
 
-  <!-- Case Studies Grid -->
-  <section class="py-16 border-b border-[#3a312c]">
+  <section class="py-16 border-b border-hairline">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
         {caseStudies.map((study) => (
-          <a href={`/casestudies/${study.slug}`} class="group bg-[#241e1b] border border-[#3a312c] rounded-3xl overflow-hidden hover:border-[#f36e21]/50 transition-all flex flex-col justify-between">
+          <a href={`/casestudies/${study.slug}`} class="group bg-charcoal border border-hairline rounded-2xl overflow-hidden hover:border-signal/60 transition-all flex flex-col justify-between">
             <div>
-              <div class="aspect-video overflow-hidden relative">
-                <img src={study.images[0]} alt={study.title} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
-                <span class="absolute top-3 left-3 bg-[#181412]/80 backdrop-blur-md text-[#f36e21] text-[10px] font-bold px-3 py-1 rounded-full border border-[#f36e21]/30">
+              <div class="aspect-video overflow-hidden relative bg-peat">
+                <img src={study.images[0]} alt={study.title} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" />
+                <span class="absolute top-3 left-3 bg-peat/85 backdrop-blur-md text-signal font-mono text-[10px] font-bold px-2.5 py-1 rounded border border-hairline">
                   <i class="fa-solid fa-location-dot mr-1"></i>{study.location}
                 </span>
-                <span class="absolute bottom-3 right-3 bg-[#181412]/80 backdrop-blur-md text-slate-300 text-[10px] font-bold px-2.5 py-1 rounded-full border border-[#3a312c]">
-                  <i class="fa-solid fa-images text-[#f36e21] mr-1"></i>{study.images.length} Photos
+                <span class="absolute bottom-3 right-3 bg-peat/85 backdrop-blur-md text-chalk font-mono text-[10px] px-2.5 py-1 rounded border border-hairline">
+                  <i class="fa-solid fa-images text-signal mr-1"></i>{study.images.length} Photos
                 </span>
               </div>
               <div class="p-6 space-y-3">
-                <div class="flex items-center justify-between text-[11px] font-bold">
-                  <span class="text-[#f36e21] uppercase tracking-wider">{study.service}</span>
-                  <span class="text-slate-400">{study.customer}</span>
+                <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-wider">
+                  <span class="text-signal font-bold">{study.service}</span>
+                  <span class="text-muted">{study.customer}</span>
                 </div>
-                <h2 class="font-heading font-black text-xl text-[#fdf6e2] group-hover:text-[#f36e21] transition-colors line-clamp-2">
+                <h2 class="font-heading font-extrabold text-2xl uppercase text-chalk group-hover:text-signal transition-colors line-clamp-2 leading-tight">
                   {study.title}
                 </h2>
-                <p class="text-slate-400 text-xs leading-relaxed line-clamp-3">
+                <p class="text-muted text-xs leading-relaxed line-clamp-3">
                   {study.summary}
                 </p>
               </div>
             </div>
-            <div class="p-6 pt-0 flex items-center justify-between text-xs font-bold text-[#f36e21]">
-              <span>Read Full Case Study</span>
-              <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+            <div class="px-6 pb-6 pt-3 border-t border-hairline flex items-center justify-between font-mono text-xs font-bold text-chalk group-hover:text-signal">
+              <span>Read Build Breakdown</span>
+              <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform text-signal"></i>
             </div>
           </a>
         ))}

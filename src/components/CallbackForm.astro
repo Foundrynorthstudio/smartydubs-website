@@ -1,0 +1,254 @@
+---
+interface Props {
+  formId?: string;
+  heading?: string;
+  subheading?: string;
+  defaultService?: string;
+  compact?: boolean;
+  ctaLabel?: string;
+}
+
+const {
+  formId = 'callback-form',
+  heading = 'Request a Doorstep Callback',
+  subheading = 'Leave your details — Martin & Stevie will call you back with availability and a clear quote.',
+  defaultService = 'Mobile Habitation Safety Check',
+  compact = false,
+  ctaLabel = 'Request My Callback',
+} = Astro.props;
+
+const services = [
+  { key: 'habitation', label: 'Mobile Habitation Safety Check' },
+  { key: 'solar', label: 'Off-Grid Solar & Lithium Retrofit' },
+  { key: 'heater', label: 'Diesel Night Heater Install / Service' },
+  { key: 'awning', label: 'Fiamma Awning & Exterior Styling' },
+  { key: 'servicing', label: 'Conversion Servicing & Diagnostics' },
+  { key: 'multiple', label: 'Multiple Upgrades / General Enquiry' },
+];
+---
+
+<div class="bg-charcoal border border-hairline rounded-2xl p-6 sm:p-7 shadow-2xl">
+  <div class="space-y-1.5 mb-5">
+    <div class="flex items-center justify-between gap-2">
+      <span class="font-mono text-[10px] uppercase tracking-widest text-signal font-bold">
+        ● Fast Callback · Central Scotland
+      </span>
+      <span class="font-mono text-[10px] text-muted">No Obligation</span>
+    </div>
+    <h3 class="font-heading font-extrabold text-2xl sm:text-3xl uppercase tracking-tight text-chalk leading-none">
+      {heading}
+    </h3>
+    <p class="text-muted text-xs leading-relaxed">
+      {subheading}
+    </p>
+  </div>
+
+  <form id={formId} data-callback-form class="space-y-3.5 text-xs">
+    <div class="grid sm:grid-cols-2 gap-3">
+      <div class="space-y-1">
+        <label for={`${formId}-name`} class="block font-mono text-[10px] uppercase tracking-wider text-muted font-semibold">
+          Your Name *
+        </label>
+        <input
+          type="text"
+          id={`${formId}-name`}
+          name="name"
+          required
+          placeholder="e.g. Craig Stewart"
+          class="w-full px-3.5 py-2.5 rounded-lg bg-peat border border-hairline text-chalk placeholder:text-muted/60 focus:outline-none focus:border-signal transition-colors"
+        />
+      </div>
+      <div class="space-y-1">
+        <label for={`${formId}-phone`} class="block font-mono text-[10px] uppercase tracking-wider text-muted font-semibold">
+          Phone Number *
+        </label>
+        <input
+          type="tel"
+          id={`${formId}-phone`}
+          name="phone"
+          required
+          placeholder="07123 456789"
+          class="w-full px-3.5 py-2.5 rounded-lg bg-peat border border-hairline text-chalk placeholder:text-muted/60 focus:outline-none focus:border-signal transition-colors"
+        />
+      </div>
+    </div>
+
+    <div class="grid sm:grid-cols-2 gap-3">
+      <div class="space-y-1">
+        <label for={`${formId}-location`} class="block font-mono text-[10px] uppercase tracking-wider text-muted font-semibold">
+          Town / Postcode *
+        </label>
+        <input
+          type="text"
+          id={`${formId}-location`}
+          name="location"
+          required
+          placeholder="e.g. Stirling, FK8"
+          class="w-full px-3.5 py-2.5 rounded-lg bg-peat border border-hairline text-chalk placeholder:text-muted/60 focus:outline-none focus:border-signal transition-colors"
+        />
+      </div>
+      <div class="space-y-1">
+        <label for={`${formId}-vehicle`} class="block font-mono text-[10px] uppercase tracking-wider text-muted font-semibold">
+          Camper Model *
+        </label>
+        <select
+          id={`${formId}-vehicle`}
+          name="vehicle"
+          required
+          class="w-full px-3.5 py-2.5 rounded-lg bg-peat border border-hairline text-chalk focus:outline-none focus:border-signal transition-colors"
+        >
+          <option value="VW Transporter T6.1">VW Transporter T6.1</option>
+          <option value="VW Transporter T6">VW Transporter T6</option>
+          <option value="VW Transporter T5.1">VW Transporter T5.1</option>
+          <option value="VW Transporter T5">VW Transporter T5</option>
+          <option value="Other Camper / Motorhome">Other Camper / Motorhome</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="space-y-1">
+      <label for={`${formId}-service`} class="block font-mono text-[10px] uppercase tracking-wider text-muted font-semibold">
+        What Do You Need? *
+      </label>
+      <select
+        id={`${formId}-service`}
+        name="service"
+        required
+        data-service-select
+        class="w-full px-3.5 py-2.5 rounded-lg bg-peat border border-hairline text-chalk focus:outline-none focus:border-signal transition-colors"
+      >
+        {services.map((s) => (
+          <option value={s.label} data-key={s.key} selected={s.label === defaultService}>
+            {s.label}
+          </option>
+        ))}
+      </select>
+    </div>
+
+    {!compact && (
+      <div class="space-y-1">
+        <label for={`${formId}-email`} class="block font-mono text-[10px] uppercase tracking-wider text-muted font-semibold">
+          Email Address (Optional)
+        </label>
+        <input
+          type="email"
+          id={`${formId}-email`}
+          name="email"
+          placeholder="you@example.com"
+          class="w-full px-3.5 py-2.5 rounded-lg bg-peat border border-hairline text-chalk placeholder:text-muted/60 focus:outline-none focus:border-signal transition-colors"
+        />
+      </div>
+    )}
+
+    <div class="space-y-1">
+      <label for={`${formId}-details`} class="block font-mono text-[10px] uppercase tracking-wider text-muted font-semibold">
+        {compact ? 'Notes / Preferred Callback Time (Optional)' : 'Van Details & Preferred Dates'}
+      </label>
+      <textarea
+        id={`${formId}-details`}
+        name="details"
+        rows={compact ? 2 : 3}
+        placeholder="e.g. Due annual hab check before our NC500 trip, or looking for 200Ah lithium + solar quote..."
+        class="w-full px-3.5 py-2.5 rounded-lg bg-peat border border-hairline text-chalk placeholder:text-muted/60 focus:outline-none focus:border-signal transition-colors resize-none"
+      ></textarea>
+    </div>
+
+    <!-- Hidden PPC / SEO Attribution Fields -->
+    <input type="hidden" name="page_url" value="" />
+    <input type="hidden" name="utm_source" value="" />
+    <input type="hidden" name="utm_medium" value="" />
+    <input type="hidden" name="utm_campaign" value="" />
+    <input type="hidden" name="utm_term" value="" />
+
+    <p data-form-error class="hidden text-red-400 text-xs font-medium"></p>
+
+    <button
+      type="submit"
+      data-submit-btn
+      class="w-full py-3.5 px-5 rounded-xl bg-signal hover:bg-orange-500 text-ink font-mono font-bold text-xs uppercase tracking-wider shadow-lg transition-all flex items-center justify-center gap-2 cursor-pointer"
+    >
+      <span>{ctaLabel}</span>
+      <i class="fa-solid fa-arrow-right text-[11px]"></i>
+    </button>
+
+    <p class="text-[11px] text-muted text-center pt-1">
+      Prefer to talk now? Call <a href="tel:01324321024" class="text-chalk font-mono font-semibold hover:text-signal">01324 321024</a>
+    </p>
+  </form>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLFormElement>('form[data-callback-form]').forEach((form) => {
+    if (form.dataset.bound === 'true') return;
+    form.dataset.bound = 'true';
+
+    const params = new URLSearchParams(window.location.search);
+
+    // Pre-select service from ?service=habitation|solar|heater|awning|servicing
+    const serviceParam = params.get('service')?.toLowerCase();
+    const serviceSelect = form.querySelector<HTMLSelectElement>('[data-service-select]');
+    if (serviceParam && serviceSelect) {
+      const match = Array.from(serviceSelect.options).find(
+        (opt) => opt.dataset.key === serviceParam || opt.value.toLowerCase().includes(serviceParam)
+      );
+      if (match) serviceSelect.value = match.value;
+    }
+
+    // Populate attribution fields
+    const setHidden = (name: string, val: string) => {
+      const el = form.querySelector<HTMLInputElement>(`input[name="${name}"]`);
+      if (el) el.value = val;
+    };
+    setHidden('page_url', window.location.href);
+    setHidden('utm_source', params.get('utm_source') ?? '');
+    setHidden('utm_medium', params.get('utm_medium') ?? '');
+    setHidden('utm_campaign', params.get('utm_campaign') ?? '');
+    setHidden('utm_term', params.get('utm_term') ?? '');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const btn = form.querySelector<HTMLButtonElement>('[data-submit-btn]');
+      const errEl = form.querySelector<HTMLElement>('[data-form-error]');
+      const originalHtml = btn?.innerHTML ?? '';
+
+      if (errEl) {
+        errEl.classList.add('hidden');
+        errEl.textContent = '';
+      }
+      if (btn) {
+        btn.disabled = true;
+        btn.textContent = 'Sending Request...';
+      }
+
+      const payload = Object.fromEntries(new FormData(form).entries());
+
+      try {
+        const res = await fetch('/api/send-email', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        });
+
+        if (res.ok) {
+          window.location.href = '/success';
+          return;
+        }
+
+        if (errEl) {
+          errEl.textContent = 'Could not send right now. Please call us directly on 01324 321024.';
+          errEl.classList.remove('hidden');
+        }
+      } catch {
+        if (errEl) {
+          errEl.textContent = 'Network error. Please check your connection or call 01324 321024.';
+          errEl.classList.remove('hidden');
+        }
+      } finally {
+        if (btn) {
+          btn.disabled = false;
+          btn.innerHTML = originalHtml;
+        }
+      }
+    });
+  });
+</script>

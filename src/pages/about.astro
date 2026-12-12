@@ -2,124 +2,104 @@
 import Layout from '../layouts/Layout.astro';
 ---
 
-<Layout 
-  title="About Smarty Dubs | Mobile VW Transporter Specialists Larbert" 
-  description="Learn about Martin & Stevie, Scotland's dedicated mobile VW Transporter specialists based in Larbert. Bringing mobile workshop care to your driveway."
+<Layout
+  title="About Smarty Dubs | Mobile VW Transporter Specialists Larbert"
+  description="Meet Martin & Stevie, Scotland's dedicated mobile VW Transporter specialists based in Larbert. Bringing mobile workshop care directly to your driveway across Central Scotland."
 >
-  <!-- Page Header -->
-  <section class="py-16 border-b border-[#3a312c] bg-gradient-to-b from-[#181412] via-[#241e1b] to-[#181412]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
-      <span class="text-[#f36e21] font-bold text-xs uppercase tracking-widest bg-[#f36e21]/10 px-3.5 py-1.5 rounded-full border border-[#f36e21]/20">
-        Larbert Base • Serving Central Scotland
+  <section class="py-14 md:py-20 border-b border-hairline tech-grid">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+      <span class="font-mono text-[11px] uppercase tracking-widest text-signal font-bold">
+        Larbert Base · Serving Central Scotland
       </span>
-      <h1 class="font-heading text-4xl sm:text-5xl font-black text-[#fdf6e2]">About Smarty Dubs</h1>
-      <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-        Scotland's dedicated mobile VW Transporter specialist. Based in Larbert, we bring equipped mobile workshop vehicles, specialised VW diagnostic software, and expert craftsmanship right to your driveway or workplace.
+      <h1 class="font-heading font-extrabold text-5xl sm:text-6xl uppercase text-chalk leading-[0.95]">
+        About <span class="text-signal">Smarty Dubs</span>
+      </h1>
+      <p class="text-muted text-base sm:text-lg max-w-2xl leading-relaxed">
+        Scotland's dedicated mobile VW Transporter specialist. Based in Larbert, we bring equipped mobile workshop vehicles, VW diagnostic software, and technical craftsmanship directly to your driveway or workplace.
       </p>
     </div>
   </section>
 
   <!-- Team Profiles -->
-  <section class="py-16 border-b border-[#3a312c]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-      <div class="text-center max-w-2xl mx-auto">
-        <h2 class="font-heading text-3xl font-black text-[#fdf6e2]">Meet The Team</h2>
-        <p class="text-slate-400 text-xs sm:text-sm mt-1">Dedicated specialists behind your doorstep visits.</p>
+  <section class="py-16 border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <div class="space-y-1">
+        <span class="font-mono text-[11px] uppercase tracking-widest text-signal font-bold">The Specialists</span>
+        <h2 class="font-heading font-extrabold text-4xl uppercase text-chalk leading-none">Meet Martin &amp; Stevie</h2>
       </div>
 
-      <div class="grid md:grid-cols-2 gap-8">
-        
-        <!-- Martin Profile Card -->
-        <div class="bg-[#241e1b] border border-[#3a312c] rounded-3xl p-6 sm:p-8 space-y-4 flex flex-col justify-between">
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-charcoal border border-hairline rounded-2xl p-7 space-y-5 flex flex-col justify-between">
           <div class="space-y-3">
-            <div class="w-16 h-16 rounded-2xl bg-[#f36e21]/10 border border-[#f36e21]/30 text-[#f36e21] flex items-center justify-center text-3xl">
+            <div class="w-12 h-12 rounded-xl bg-peat border border-hairline text-signal flex items-center justify-center text-xl">
               <i class="fa-solid fa-microchip"></i>
             </div>
             <div>
-              <h3 class="font-heading font-black text-2xl text-[#fdf6e2]">Martin</h3>
-              <span class="text-xs font-bold text-[#f36e21] uppercase tracking-wider">Co-Owner & VW Technical Specialist</span>
+              <h3 class="font-heading font-extrabold text-3xl uppercase text-chalk">Martin</h3>
+              <span class="font-mono text-[11px] font-bold text-signal uppercase tracking-wider">Co-Owner · VW Technical Specialist</span>
             </div>
-            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+            <p class="text-muted text-sm leading-relaxed">
               Specialising in VW Transporter T5 to T6.1 electrical systems, off-grid lithium and solar installations, diesel night heating systems, and comprehensive mobile habitation safety inspections.
             </p>
           </div>
-          <div class="flex flex-wrap gap-2 pt-4 border-t border-[#3a312c]">
-            <span class="text-[10px] bg-[#181412] text-slate-300 px-3 py-1 rounded-full border border-[#3a312c]">Off-Grid Electrics</span>
-            <span class="text-[10px] bg-[#181412] text-slate-300 px-3 py-1 rounded-full border border-[#3a312c]">Habitation Safety</span>
-            <span class="text-[10px] bg-[#181412] text-slate-300 px-3 py-1 rounded-full border border-[#3a312c]">Diesel Heaters</span>
+          <div class="flex flex-wrap gap-2 pt-4 border-t border-hairline font-mono text-[10px]">
+            <span class="px-2.5 py-1 rounded bg-peat border border-hairline text-chalk">Off-Grid Electrics</span>
+            <span class="px-2.5 py-1 rounded bg-peat border border-hairline text-chalk">Habitation Safety</span>
+            <span class="px-2.5 py-1 rounded bg-peat border border-hairline text-chalk">Diesel Heaters</span>
           </div>
         </div>
 
-        <!-- Stevie Profile Card -->
-        <div class="bg-[#241e1b] border border-[#3a312c] rounded-3xl p-6 sm:p-8 space-y-4 flex flex-col justify-between">
+        <div class="bg-charcoal border border-hairline rounded-2xl p-7 space-y-5 flex flex-col justify-between">
           <div class="space-y-3">
-            <div class="w-16 h-16 rounded-2xl bg-[#f36e21]/10 border border-[#f36e21]/30 text-[#f36e21] flex items-center justify-center text-3xl">
-              <i class="fa-solid fa-[#f36e21] fa-wrench"></i>
+            <div class="w-12 h-12 rounded-xl bg-peat border border-hairline text-signal flex items-center justify-center text-xl">
+              <i class="fa-solid fa-wrench"></i>
             </div>
             <div>
-              <h3 class="font-heading font-black text-2xl text-[#fdf6e2]">Stevie</h3>
-              <span class="text-xs font-bold text-[#f36e21] uppercase tracking-wider">Co-Owner & VW Mobile Specialist</span>
+              <h3 class="font-heading font-extrabold text-3xl uppercase text-chalk">Stevie</h3>
+              <span class="font-mono text-[11px] font-bold text-signal uppercase tracking-wider">Co-Owner · VW Mobile Specialist</span>
             </div>
-            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+            <p class="text-muted text-sm leading-relaxed">
               Expert in Fiamma wind-out cassette awnings, exterior styling upgrades, cabinetry repairs, VW computer fault diagnostics, and mechanical maintenance across T5, T5.1, T6, and T6.1 models.
             </p>
           </div>
-          <div class="flex flex-wrap gap-2 pt-4 border-t border-[#3a312c]">
-            <span class="text-[10px] bg-[#181412] text-slate-300 px-3 py-1 rounded-full border border-[#3a312c]">Fiamma Awnings</span>
-            <span class="text-[10px] bg-[#181412] text-slate-300 px-3 py-1 rounded-full border border-[#3a312c]">Exterior Styling</span>
-            <span class="text-[10px] bg-[#181412] text-slate-300 px-3 py-1 rounded-full border border-[#3a312c]">Cabinetry & Mechanics</span>
+          <div class="flex flex-wrap gap-2 pt-4 border-t border-hairline font-mono text-[10px]">
+            <span class="px-2.5 py-1 rounded bg-peat border border-hairline text-chalk">Fiamma Awnings</span>
+            <span class="px-2.5 py-1 rounded bg-peat border border-hairline text-chalk">Exterior Styling</span>
+            <span class="px-2.5 py-1 rounded bg-peat border border-hairline text-chalk">Cabinetry &amp; Diagnostics</span>
           </div>
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- Doorstep Service Area Box -->
-  <section class="py-16 border-b border-[#3a312c]">
+  <!-- Coverage Area -->
+  <section class="py-16">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="bg-[#241e1b] border border-[#3a312c] rounded-3xl p-8 lg:p-12 space-y-8">
-        <div class="max-w-3xl space-y-3">
-          <span class="text-[#f36e21] font-bold text-xs uppercase tracking-widest bg-[#f36e21]/10 px-3 py-1 rounded-full border border-[#f36e21]/20">
-            Coverage Area
-          </span>
-          <h2 class="font-heading text-3xl font-black text-[#fdf6e2]">Central Scotland Mobile Service Area</h2>
-          <p class="text-slate-300 text-sm leading-relaxed">
-            Operating from our central base in Larbert, our equipped mobile workshop vehicle brings all necessary power, specialist tools, and genuine components directly to your doorstep. You don't have to worry about dropping off or picking up your campervan.
+      <div class="bg-charcoal border border-hairline rounded-2xl p-8 lg:p-10 space-y-8">
+        <div class="max-w-3xl space-y-2">
+          <span class="font-mono text-[11px] uppercase tracking-widest text-signal font-bold">Coverage Area</span>
+          <h2 class="font-heading font-extrabold text-4xl uppercase text-chalk leading-none">Central Scotland Mobile Service Area</h2>
+          <p class="text-muted text-sm leading-relaxed">
+            Operating from our central base in Larbert, our equipped mobile workshop brings onboard power, specialist tooling, and genuine VW components directly to your driveway.
           </p>
         </div>
 
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 text-xs font-bold text-slate-200">
-          <div class="bg-[#181412] p-4 rounded-xl border border-[#3a312c] flex items-center gap-3">
-            <i class="fa-solid fa-location-dot text-[#f36e21] text-lg"></i> Larbert & Falkirk
-          </div>
-          <div class="bg-[#181412] p-4 rounded-xl border border-[#3a312c] flex items-center gap-3">
-            <i class="fa-solid fa-location-dot text-[#f36e21] text-lg"></i> Stirling
-          </div>
-          <div class="bg-[#181412] p-4 rounded-xl border border-[#3a312c] flex items-center gap-3">
-            <i class="fa-solid fa-location-dot text-[#f36e21] text-lg"></i> Clackmannanshire
-          </div>
-          <div class="bg-[#181412] p-4 rounded-xl border border-[#3a312c] flex items-center gap-3">
-            <i class="fa-solid fa-location-dot text-[#f36e21] text-lg"></i> Edinburgh & Lothians
-          </div>
-          <div class="bg-[#181412] p-4 rounded-xl border border-[#3a312c] flex items-center gap-3">
-            <i class="fa-solid fa-location-dot text-[#f36e21] text-lg"></i> Greater Glasgow
-          </div>
-          <div class="bg-[#181412] p-4 rounded-xl border border-[#3a312c] flex items-center gap-3">
-            <i class="fa-solid fa-location-dot text-[#f36e21] text-lg"></i> Fife & Perthshire
-          </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 font-mono text-xs text-chalk">
+          <div class="bg-peat p-4 rounded-xl border border-hairline flex items-center gap-3"><i class="fa-solid fa-location-dot text-signal"></i> Larbert &amp; Falkirk</div>
+          <div class="bg-peat p-4 rounded-xl border border-hairline flex items-center gap-3"><i class="fa-solid fa-location-dot text-signal"></i> Stirling</div>
+          <div class="bg-peat p-4 rounded-xl border border-hairline flex items-center gap-3"><i class="fa-solid fa-location-dot text-signal"></i> Clackmannanshire</div>
+          <div class="bg-peat p-4 rounded-xl border border-hairline flex items-center gap-3"><i class="fa-solid fa-location-dot text-signal"></i> Edinburgh &amp; Lothians</div>
+          <div class="bg-peat p-4 rounded-xl border border-hairline flex items-center gap-3"><i class="fa-solid fa-location-dot text-signal"></i> Greater Glasgow</div>
+          <div class="bg-peat p-4 rounded-xl border border-hairline flex items-center gap-3"><i class="fa-solid fa-location-dot text-signal"></i> Fife &amp; Perthshire</div>
         </div>
 
-        <div class="bg-[#181412] p-6 rounded-2xl border border-[#f36e21]/30 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div class="flex items-center gap-4 text-center sm:text-left">
-            <i class="fa-solid fa-van-shuttle text-[#f36e21] text-3xl shrink-0"></i>
-            <div>
-              <h4 class="font-heading font-bold text-white text-sm">Mobile Workshop Vehicle</h4>
-              <p class="text-slate-400 text-xs">Fully loaded with onboard power, diagnostic scanners & specialist tooling.</p>
-            </div>
+        <div class="bg-chalk text-ink p-6 rounded-xl flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div class="text-center sm:text-left">
+            <strong class="font-heading font-extrabold text-2xl uppercase block leading-none">Ready to Book Your Driveway Visit?</strong>
+            <span class="text-xs text-ink/75">Leave your postcode and we'll call you back with available dates.</span>
           </div>
-          <a href="/contact" class="px-6 py-3 rounded-xl bg-[#f36e21] hover:bg-orange-600 text-[#181412] font-black text-xs uppercase tracking-wider shrink-0 w-full sm:w-auto text-center">
-            Book Doorstep Visit
+          <a href="/contact" class="px-6 py-3 rounded-xl bg-signal hover:bg-orange-500 text-ink font-mono font-bold text-xs uppercase tracking-wider shrink-0">
+            Request Callback
           </a>
         </div>
       </div>

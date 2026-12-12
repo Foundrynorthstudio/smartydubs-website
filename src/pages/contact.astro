@@ -1,193 +1,75 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import CallbackForm from '../components/CallbackForm.astro';
 ---
 
-<Layout 
-  title="Book Doorstep Visit | Smarty Dubs Mobile VW Specialist" 
-  description="Contact Martin & Stevie to book a mobile VW Transporter upgrade or habitation check at your driveway across Stirling, Falkirk, Edinburgh, Glasgow & Fife."
+<Layout
+  title="Request a Callback | Smarty Dubs Mobile VW Specialist"
+  description="Book a mobile VW Transporter habitation check, off-grid upgrade, or conversion service at your driveway across Stirling, Falkirk, Edinburgh, Glasgow & Fife."
 >
-  <!-- Page Header -->
-  <section class="py-16 border-b border-[#3a312c] bg-gradient-to-b from-[#181412] via-[#241e1b] to-[#181412]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
-      <span class="text-[#f36e21] font-bold text-xs uppercase tracking-widest bg-[#f36e21]/10 px-3.5 py-1.5 rounded-full border border-[#f36e21]/20">
-        Direct Doorstep Booking
-      </span>
-      <h1 class="font-heading text-4xl sm:text-5xl font-black text-[#fdf6e2]">Book Your Mobile Doorstep Visit</h1>
-      <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto">
-        Tell us what your campervan needs and where you're located. Martin & Stevie will confirm availability and get back to you promptly.
-      </p>
-    </div>
-  </section>
-
-  <!-- Contact & Booking Section -->
-  <section class="py-16 border-b border-[#3a312c]">
+  <section class="py-14 md:py-20 border-b border-hairline tech-grid">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-12 gap-12">
-        
-        <!-- Info Column -->
+      <div class="grid lg:grid-cols-12 gap-12 items-start">
+
+        <!-- Left Direct Contact & Trust Info -->
         <div class="lg:col-span-5 space-y-8">
           <div class="space-y-4">
-            <h2 class="font-heading font-black text-2xl text-[#fdf6e2]">Get In Touch</h2>
-            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
-              Have a question about an off-grid lithium setup, Fiamma awning, or habitation check? Give us a call or send a doorstep visit request using the form.
+            <span class="font-mono text-[11px] uppercase tracking-widest text-signal font-bold">
+              Direct Doorstep Booking
+            </span>
+            <h1 class="font-heading font-extrabold text-5xl sm:text-6xl uppercase text-chalk leading-[0.95]">
+              Request a <span class="text-signal">Callback</span>
+            </h1>
+            <p class="text-muted text-sm sm:text-base leading-relaxed">
+              Tell us what your campervan needs and where you're parked. Martin &amp; Stevie will call you back with clear pricing and available driveway dates.
             </p>
           </div>
 
-          <div class="space-y-4 text-xs">
-            <div class="p-4 bg-[#241e1b] border border-[#3a312c] rounded-2xl flex items-start gap-4">
-              <div class="w-10 h-10 rounded-xl bg-[#f36e21]/10 border border-[#f36e21]/30 text-[#f36e21] flex items-center justify-center text-lg shrink-0">
+          <div class="space-y-3 font-mono text-xs">
+            <a href="tel:01324321024" class="p-4 rounded-xl bg-charcoal border border-hairline hover:border-signal transition-colors flex items-center gap-4">
+              <div class="w-10 h-10 rounded-lg bg-peat border border-hairline text-signal flex items-center justify-center text-base shrink-0">
                 <i class="fa-solid fa-phone"></i>
               </div>
               <div>
-                <strong class="text-[#fdf6e2] block text-sm">Phone Hotline</strong>
-                <a href="tel:01324321024" class="text-[#f36e21] font-bold text-base hover:underline">01324 321024</a>
-                <p class="text-slate-400 text-[11px] mt-0.5">Call to speak directly with Martin or Stevie.</p>
+                <span class="text-muted text-[10px] uppercase block">Direct Phone Line</span>
+                <strong class="text-chalk text-base">01324 321024</strong>
               </div>
-            </div>
+            </a>
 
-            <div class="p-4 bg-[#241e1b] border border-[#3a312c] rounded-2xl flex items-start gap-4">
-              <div class="w-10 h-10 rounded-xl bg-[#f36e21]/10 border border-[#f36e21]/30 text-[#f36e21] flex items-center justify-center text-lg shrink-0">
+            <div class="p-4 rounded-xl bg-charcoal border border-hairline flex items-center gap-4">
+              <div class="w-10 h-10 rounded-lg bg-peat border border-hairline text-signal flex items-center justify-center text-base shrink-0">
                 <i class="fa-solid fa-location-dot"></i>
               </div>
               <div>
-                <strong class="text-[#fdf6e2] block text-sm">Mobile Workshop Base</strong>
-                <span class="text-slate-200 font-bold">Larbert, Central Scotland</span>
-                <p class="text-slate-400 text-[11px] mt-0.5">Serving Stirling, Falkirk, Edinburgh, Glasgow, Fife & surrounds.</p>
+                <span class="text-muted text-[10px] uppercase block">Mobile Workshop Base</span>
+                <strong class="text-chalk text-sm">Larbert · Central Scotland</strong>
+                <span class="text-muted text-[11px] block">Stirling, Falkirk, Edinburgh, Glasgow &amp; Fife</span>
               </div>
             </div>
 
-            <div class="p-4 bg-[#241e1b] border border-[#3a312c] rounded-2xl flex items-start gap-4">
-              <div class="w-10 h-10 rounded-xl bg-[#f36e21]/10 border border-[#f36e21]/30 text-[#f36e21] flex items-center justify-center text-lg shrink-0">
+            <div class="p-4 rounded-xl bg-charcoal border border-hairline flex items-center gap-4">
+              <div class="w-10 h-10 rounded-lg bg-peat border border-hairline text-signal flex items-center justify-center text-base shrink-0">
                 <i class="fa-regular fa-clock"></i>
               </div>
               <div>
-                <strong class="text-[#fdf6e2] block text-sm">Operating Hours</strong>
-                <span class="text-slate-200 font-bold">Monday – Friday: 8:30am – 5:30pm</span>
+                <span class="text-muted text-[10px] uppercase block">Operating Hours</span>
+                <strong class="text-chalk text-sm">Mon – Fri: 08:30 – 17:30</strong>
               </div>
             </div>
           </div>
-
-          <!-- Vehicle Focus Note -->
-          <div class="p-4 bg-[#181412] border border-[#f36e21]/30 rounded-2xl text-xs space-y-1">
-            <span class="text-[#f36e21] font-bold uppercase tracking-wider text-[10px]"><i class="fa-solid fa-circle-check mr-1"></i> Campervan Service Focus</span>
-            <p class="text-slate-300">
-              We specialise in VW Transporter models (T6.1, T6, T5.1, T5) carrying exact-fit parts and diagnostics. We also service other campervan models—let us know what van you have!
-            </p>
-          </div>
         </div>
 
-        <!-- Booking Form Column -->
+        <!-- Right Full Callback Form -->
         <div class="lg:col-span-7">
-          <div class="bg-[#241e1b] border border-[#3a312c] p-6 sm:p-8 rounded-3xl space-y-6">
-            <div>
-              <h3 class="font-heading font-black text-2xl text-[#fdf6e2]">Doorstep Booking Request</h3>
-              <p class="text-slate-400 text-xs mt-1">Fill out your details below and we will get back to you with available dates.</p>
-            </div>
-
-            <form id="booking-form" class="space-y-4 text-xs">
-              <div class="grid sm:grid-cols-2 gap-4">
-                <div class="space-y-1.5">
-                  <label for="name" class="font-bold text-slate-200">Your Name *</label>
-                  <input type="text" id="name" name="name" required placeholder="John Smith" class="w-full px-4 py-3 rounded-xl bg-[#181412] border border-[#3a312c] text-slate-100 focus:outline-none focus:border-[#f36e21]" />
-                </div>
-                <div class="space-y-1.5">
-                  <label for="phone" class="font-bold text-slate-200">Phone Number *</label>
-                  <input type="tel" id="phone" name="phone" required placeholder="07123 456789" class="w-full px-4 py-3 rounded-xl bg-[#181412] border border-[#3a312c] text-slate-100 focus:outline-none focus:border-[#f36e21]" />
-                </div>
-              </div>
-
-              <div class="grid sm:grid-cols-2 gap-4">
-                <div class="space-y-1.5">
-                  <label for="email" class="font-bold text-slate-200">Email Address *</label>
-                  <input type="email" id="email" name="email" required placeholder="john@example.com" class="w-full px-4 py-3 rounded-xl bg-[#181412] border border-[#3a312c] text-slate-100 focus:outline-none focus:border-[#f36e21]" />
-                </div>
-                <div class="space-y-1.5">
-                  <label for="location" class="font-bold text-slate-200">Location / Postcode *</label>
-                  <input type="text" id="location" name="location" required placeholder="e.g. Stirling, FK8" class="w-full px-4 py-3 rounded-xl bg-[#181412] border border-[#3a312c] text-slate-100 focus:outline-none focus:border-[#f36e21]" />
-                </div>
-              </div>
-
-              <div class="grid sm:grid-cols-2 gap-4">
-                <div class="space-y-1.5">
-                  <label for="vehicle" class="font-bold text-slate-200">Camper Model *</label>
-                  <select id="vehicle" name="vehicle" required class="w-full px-4 py-3 rounded-xl bg-[#181412] border border-[#3a312c] text-slate-100 focus:outline-none focus:border-[#f36e21]">
-                    <option value="VW Transporter T6.1">VW Transporter T6.1</option>
-                    <option value="VW Transporter T6">VW Transporter T6</option>
-                    <option value="VW Transporter T5.1">VW Transporter T5.1</option>
-                    <option value="VW Transporter T5">VW Transporter T5</option>
-                    <option value="Other Camper Model">Other Camper Model</option>
-                  </select>
-                </div>
-                <div class="space-y-1.5">
-                  <label for="service" class="font-bold text-slate-200">Required Service *</label>
-                  <select id="service" name="service" required class="w-full px-4 py-3 rounded-xl bg-[#181412] border border-[#3a312c] text-slate-100 focus:outline-none focus:border-[#f36e21]">
-                    <option value="Mobile Habitation Safety Check">Mobile Habitation Safety Check</option>
-                    <option value="Solar & Lithium Off-Grid Install">Solar & Lithium Off-Grid Install</option>
-                    <option value="Fiamma Awning Fitting">Fiamma Awning Fitting</option>
-                    <option value="Diesel Night Heater">Diesel Night Heater</option>
-                    <option value="Styling, Cabinetry or Maintenance">Styling, Cabinetry or Maintenance</option>
-                    <option value="Multiple Upgrades / Other Repair">Multiple Upgrades / Other Repair</option>
-                  </select>
-                </div>
-              </div>
-
-              <div class="space-y-1.5">
-                <label for="details" class="font-bold text-slate-200">Details & Preferred Dates</label>
-                <textarea id="details" name="details" rows="4" placeholder="Tell us a bit about your van and what upgrades or maintenance you need done on your driveway..." class="w-full px-4 py-3 rounded-xl bg-[#181412] border border-[#3a312c] text-slate-100 focus:outline-none focus:border-[#f36e21]"></textarea>
-              </div>
-
-              <button id="submit-btn" type="submit" class="w-full py-4 rounded-xl bg-[#f36e21] hover:bg-orange-600 text-[#181412] font-black text-xs uppercase tracking-wider shadow-lg transition-all flex items-center justify-center gap-2">
-                <i class="fa-solid fa-paper-plane"></i> Submit Doorstep Booking Request
-              </button>
-            </form>
-          </div>
+          <CallbackForm
+            formId="contact-callback"
+            heading="Doorstep Enquiry & Callback"
+            subheading="Fill in your details below—we typically respond the same working day."
+            compact={false}
+            ctaLabel="Submit Callback Request"
+          />
         </div>
-
       </div>
     </div>
   </section>
-
-  <!-- Client-side script to dispatch directly to Resend Serverless Function -->
-  <script>
-    const form = document.getElementById('booking-form') as HTMLFormElement;
-    const submitBtn = document.getElementById('submit-btn') as HTMLButtonElement;
-    
-    if (form) {
-      form.addEventListener('submit', async (e) => {
-        e.preventDefault();
-        
-        if (submitBtn) {
-          submitBtn.disabled = true;
-          submitBtn.innerText = 'Submitting...';
-        }
-        
-        const formData = new FormData(form);
-        const payload = Object.fromEntries(formData.entries());
-        
-        try {
-          const response = await fetch('/.netlify/functions/send-email', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(payload),
-          });
-
-          if (response.ok) {
-            window.location.href = '/success';
-          } else {
-            alert('There was an issue submitting your form. Please call us directly at 01324 321024.');
-            if (submitBtn) {
-              submitBtn.disabled = false;
-              submitBtn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> Submit Doorstep Booking Request';
-            }
-          }
-        } catch (error) {
-          alert('Submission error. Please check your internet connection or call us directly.');
-          if (submitBtn) {
-            submitBtn.disabled = false;
-            submitBtn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> Submit Doorstep Booking Request';
-          }
-        }
-      });
-    }
-  </script>
 </Layout>
